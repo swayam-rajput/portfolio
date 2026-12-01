@@ -233,7 +233,7 @@ function Highlight<T extends string>({ ref, ...props }: HighlightProps<T>) {
                 }}
                 transition={transition}
                 className={cn(
-                  "absolute bg-muted z-0",
+                  "absolute bg-muted rounded-sm z-0",
                   className,
                   activeClassNameState,
                 )}
