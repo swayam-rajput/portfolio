@@ -69,7 +69,6 @@ export const Projects = ({ limit, compact = false }: Props) => {
 
     return (
         <div className="flex flex-col gap-12">
-            {/* Toolbar: count on the left, filters on the right */}
 
             {featured.length > 0 && (
                 <section>

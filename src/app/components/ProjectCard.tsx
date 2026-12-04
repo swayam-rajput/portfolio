@@ -1,14 +1,23 @@
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 
-export const ProjectCard = ({
-    img_src='',
-    title='',
-    description='',
-    tech_stack=[],
-    link='',
-    link_url=''}
-) => {
+interface ProjectCardProps {
+    img_src?: string;
+    title?: string;
+    description?: string;
+    tech_stack?: string[];
+    link?: string;
+    link_url: string;
+}
+
+export function ProjectCard({
+    img_src,
+    title,
+    description,
+    tech_stack = [],
+    link,
+    link_url,
+}: ProjectCardProps) {
     console.log(img_src);
     return (
         <div className="flex flex-col p-8 rounded-sm justify-between shadow hover:shadow-md border transition ">
