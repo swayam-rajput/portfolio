@@ -1,36 +1,133 @@
 import data from "../data/projects.json";
-import { ProjectCard } from "./ProjectCard" 
-import { useState,useEffect } from "react";
+import { ProjectCard } from "./ProjectCard";
+import { useState } from "react";
+import { ProjectBar } from "./ProjectBar";
+
+export interface Project {
+    img_src: string;
+    title: string;
+    description: string;
+    tech_stack: string[];
+    link: string;
+    link_url: string;
+}
 
 interface Props {
     limit?: number;
+    compact?: boolean;
 }
-export const Projects = ({limit}:Props) => {
-    const [projects, setProjects] = useState<object[]>([]);
-    
-    useEffect(()=>{
-        if (limit){
-            setProjects(data.slice(0,limit));
 
-        }else{
-            setProjects(data);
+const projects = data as Project[];
+
+// How many projects get the big image card on the full page. The rest become compact rows.
+const FEATURED_COUNT = 100;
+
+// Filters are derived from the data you already have, so no new fields are needed.
+const FILTERS: Record<string, (p: Project) => boolean> = {
+    all: () => true,
+    ai: (p) => p.tech_stack.some((t) => ["RAG", "Ollama", "Hugging Face", "LangGraph"].includes(t)),
+    cli: (p) => /\b(CLI|TUI|terminal)\b/i.test(p.description),
+    web: (p) => p.tech_stack.some((t) => ["NextJS", "Django"].includes(t)),
+};
+
+
+
+export const Projects = ({ limit, compact = false }: Props) => {
+    const [filter, setFilter] = useState<string>("all");
+
+    if (limit) {
+        const visibleProjects = projects.slice(0, limit);
+
+        if (compact) {
+            return (
+                <ul>
+                    {visibleProjects.map((project) => (
+                        <ProjectBar
+                            key={project.title}
+                            {...project}
+                        />
+                    ))}
+                </ul>
+            );
         }
-    },[limit])
-    // useEffect(() => {
-    //         fetch('/projects.json')
-    //     .then((res) => res.json())
-    //     .then((data) => setProjects(data))
-    //     .catch((error) => console.error('Error loading projects:', error));
-    // }, []);
+
+        return (
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {visibleProjects.map((project) => (
+                    <ProjectCard key={project.title} {...project} />
+                ))}
+            </div>
+        );
+    }
+
+    // Keep the rest of your existing full-page implementation unchanged.
+
+    // Full page: filters, featured cards, then compact rows.
+    const filtered = projects.filter(FILTERS[filter]);
+    const featured = filtered.slice(0, FEATURED_COUNT);
+    const rest = filtered.slice(FEATURED_COUNT);
 
     return (
-        
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        
-            {projects.map((project,index:number)=>(
-                <ProjectCard key={index} {...project} />
-            ))}
+        <div className="flex flex-col gap-12">
+            {/* Toolbar: count on the left, filters on the right */}
+
+            {featured.length > 0 && (
+                <section>
+                  <div className="flex mb-5 items-center justify-between">
+
+
+                      <nav aria-label="Filter projects" className="flex gap-5 text-sm">
+                          {Object.keys(FILTERS).map((key) => (
+
+                              <button
+                                  key={key}
+                                  type="button"
+                                  aria-pressed={filter === key}
+                                  onClick={() => setFilter(key)}
+                                  className={`flex gap-1 `}
+                              >
+                              <p className={`lowercase underline-offset-4 transition hover:text-foreground  ${
+                                  filter === key ? "text-foreground underline" : "text-muted-foreground"
+                              }`}>{key}</p>
+
+                              {filter === key && (
+                                  <span className="text-sm">
+                                      ({filtered.length})
+                                  </span>
+                              )}
+                              </button>
+                          ))}
+
+                      </nav>
+                  </div>
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                        {featured.map((project) => (
+                            <ProjectCard key={project.title} {...project} />
+                        ))}
+                    </div>
+                </section>
+            )}
+
+            {rest.length > 0 && (
+                <section>
+                    <h2 className="mb-3 font-mono text-xs uppercase tracking-wide text-muted-foreground">
+                        more
+                    </h2>
+
+                    <ul>
+                        {rest.map((project) => (
+                          <ProjectBar
+                                key={project.title}
+                                {...project}
+                            />
+                        ))}
+                    </ul>
+                </section>
+            )}
+
+            {filtered.length === 0 && (
+                <p className="text-sm text-muted-foreground">Nothing matches that filter.</p>
+            )}
         </div>
-    
-    )
-}
+    );
+};

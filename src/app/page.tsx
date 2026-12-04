@@ -110,7 +110,7 @@ export default function Home() {
                                 </Link>
                             </div>
                             {/* <div className="md:flex hidden"> */}
-                                <Projects limit={2}/>
+                                <Projects compact limit={6}/>
                             {/* </div> */}
                     </div>
                     <div className="flex gap-6 mb-4 z-0 sm:mx-0 mx-2 flex-col">
