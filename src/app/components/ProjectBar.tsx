@@ -27,7 +27,7 @@ export const ProjectBar = ({
             <div className="flex items-center gap-3 py-3">
 
                 {/* Thumbnail */}
-                <div className="size-12 shrink-0 overflow-hidden rounded-xl border border-border/60 bg-muted/40">
+                <div className="size-12 shrink-0 overflow-hidden rounded-sm border border-border/60 bg-muted/40">
                     {img_src ? (
                         <img
                             src={img_src}
