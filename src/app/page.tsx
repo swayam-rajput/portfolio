@@ -103,7 +103,7 @@ export default function Home() {
                                 <Link href={'/projects'} className="flex w-full group justify-between">
                                     <div className="  items-center flex  gap-3">
                                         <p className="text-2xl opacity-80 group-hover:opacity-85 dark:opacity-100 dark:group-hover:opacity-70 transition-all font-bold"><TerminalIcon/></p>
-                                        <p className="text-lg opacity-80 group-hover:opacity-100 font-medium dark:opacity-100  transition-all  dark:group-hover:opacity-70"> Proof of Work</p>
+                                        <p className="text-lg opacity-80 group-hover:opacity-100 font-medium dark:opacity-100  transition-all  dark:group-hover:opacity-70"> Projects</p>
                                     </div>
                                     <p className="group-hover:translate-x-1.5 text-2xl opacity-80 scale-90  group-hover:opacity-85 dark:opacity-100 dark:group-hover:opacity-70 transition-all  "><ArrowRight /></p>
 
