@@ -1,131 +1,181 @@
 [
-        {
-            "img_src":"./projects/monomind.png",
-            "title":"Monomind",
-            "description":"A local-first personal knowledge base that imports AI conversations (ChatGPT exports), generates embeddings for semantic search, and uses RAG with citation-backed answers from your conversation history. Features anonymous multi-user isolation via UUID cookies — zero auth required.",
-            "tech_stack":["RAG","NextJS","TypeScript","Prisma", "PostgreSQL (Neon)","LanceDB","Ollama"],
-            "link":"Source Code",
-            "link_url":"https://github.com/swayam-rajput/monomind"
-        },
-        {
-            "img_src":"./projects/elk.png",
-            "title":"Elk",
-            "description":"A local-first password manager that securely stores credentials in an AES-256-GCM encrypted vault, with optional GitHub synchronization, import/export, and a terminal-based interface.",
-            "tech_stack":["Python","Textual","Cryptography","Argon2id","GitHub API"],
-            "link":"TO BE RELEASED.",
-            "link_url":""
-        },
-        {
-            "img_src":"./projects/linkun.png",
-            "title":"Linkun",
-            "description":"A social web app that lets users save, organize, and share links (articles, videos, posts, etc.) into public or private groups",
-            "tech_stack":["NextJS","Supabase","Prisma", "PostgreSQL","TailwindCSS"],
-            "link":"Visit Site",
-            "link_url":"https://linkun.vercel.app"
-        },
-        {
-            "img_src": "./projects/recallx.png",
-            "title": "RecallX",
-            "description": "A local-first CLI tool that archives X bookmarks and likes, with substring-based search, highlighted results, regex and LLM-powered classification, analytics, and data export.",
-            "tech_stack": [
-                "TypeScript",
-                "Node.js",
-                "SQLite",
-                "FTS5",
-                "Ollama"
-            ],
-            "link": "Source Code",
-            "link_url": "https://github.com/swayam-rajput/recallx"
-        },
-        {
-            "img_src":"./projects/soko.png",
-            "title":"Soko",
-            "description":"Agentic RAG-based intelligent file system built with LangGraph for semantic search, deduplication, and question answering.",
-            "tech_stack":["Python","RAG","ChromaDB", "LangGraph", "Gemini API"],
-            "link":"Source Code",
-            "link_url":"https://github.com/swayam-rajput/soko"
-        },
-        {
-            "img_src":"./projects/duffer.png",
-            "title":"Duffer",
-            "description":"CLI tool that analyzes Git diffs and generates descriptive commit messages using local and cloud LLMs.",
-            "tech_stack":["Python","Ollama"],
-            "link":"Source Code",
-            "link_url":"https://github.com/swayam-rajput/duffer"
-        },
-        {
-            "img_src": "./projects/obsidian-brief.png",
-            "title": "Obsidian Brief",
-            "description": "Terminal-based AI briefing tool that scans an Obsidian vault, displays its folder tree, summarizes notes with local AI models, and manages tasks in a distraction-free TUI.",
-            "tech_stack": ["Go", "Bubble Tea", "Ollama"],
-            "link": "Source Code",
-            "link_url": "https://github.com/swayam-rajput/obsidian-brief"
-            },
-        {
-            "img_src":"./projects/notion-brief.png",
-            "title":"Notion Brief",
-            "description":"TUI tool that extracts Notion page content, generates AI briefings, and manages daily tasks in a single interface.",
-            "tech_stack":["Go", "Ollama"],
-            "link":"Source Code",
-            "link_url":"https://github.com/swayam-rajput/notion-brief"
-
-        },
-        {
-            "img_src": "./projects/sloppy.png",
-            "title": "Sloppy",
-            "description": "An AI text detection system that classifies a piece of text as human-written or AI-generated using a fine-tuned BERT model trained on synthetic and human text datasets.",
-            "tech_stack": [
-                "Python",
-                "Hugging Face",
-                "PEFT/LoRA",
-                "Ollama",
-                "Wikipedia API"
-            ],
-            "link": "Source Code",
-            "link_url": "https://github.com/swayam-rajput/sloppy"
-        },
-        {
-            "img_src":"./projects/lura.png",
-            "title":"Lura",
-            "description":"Local RAG engine with FAISS, GGUF, and multi-format ingestion.",
-            "tech_stack":["Python","RAG","FAISS"],
-            "link":"Source Code",
-            "link_url":"https://github.com/swayam-rajput/lura"
-        },
-        {
-            "img_src": "./projects/pomo-tui.png",
-            "title": "Pomodoro TUI",
-            "description": "A keyboard-driven Pomodoro timer built in Rust with a custom TUI, auto session transitions, and persistent user settings.",
-            "tech_stack": ["Rust"],
-            "link": "Download",
-            "link_url":"https://github.com/swayam-rajput/pomo-tui"
-        },
-        {
-            "img_src":"./projects/workconnect.png",
-            "title":"WorkConnect",
-            "description":"Platform connecting residents with local vendors for management",
-            "tech_stack":["Django","Python","Bootstrap","JavaScript"],
-            "link":"Source Code",
-            "link_url":"https://github.com/swayam-rajput/WorkConnect"
-        },
-        {
-            "img_src": "./projects/portfolio.png",
-            "title": "Portfolio Website",
-            "description": "A personal portfolio website to showcase projects and skills.",
-            "tech_stack": ["JavaScript", "TailwindCSS", "NextJS"],
-            "link": "Visit Site",
-            "link_url": "https://github.com/swayam-rajput/portfolio"
-        },
-
-        {
-            "img_src": "./projects/pomodoro.png",
-            "title": "Pomodoro",
-            "description": "Pomodoro app for focus.",
-            "tech_stack": ["JavaScript", "TailwindCSS", "NextJS"],
-            "link": "Visit Site",
-            "link_url": "https://swayam-rajput.github.io/pomodoro"
-        }
-
-
-
+    {
+        "img_src": "./projects/monomind.png",
+        "title": "Monomind",
+        "description": "Local-first knowledge base that imports ChatGPT exports and answers with cited RAG over your chat history.",
+        "tech_stack": [
+            "RAG",
+            "NextJS",
+            "TypeScript",
+            "Prisma",
+            "PostgreSQL (Neon)",
+            "LanceDB",
+            "Ollama"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/monomind"
+    },
+    {
+        "img_src": "./projects/elk.png",
+        "title": "Elk",
+        "description": "Local-first password manager with an AES-256-GCM encrypted vault, GitHub sync, import, export and a TUI.",
+        "tech_stack": [
+            "Python",
+            "Textual",
+            "Cryptography",
+            "Argon2id",
+            "GitHub API"
+        ],
+        "link": "TO BE RELEASED",
+        "link_url": ""
+    },
+    {
+        "img_src": "./projects/linkun.png",
+        "title": "Linkun",
+        "description": "Social web app to save, organize and share links such as articles and videos in public or private groups.",
+        "tech_stack": [
+            "NextJS",
+            "Supabase",
+            "Prisma",
+            "PostgreSQL",
+            "TailwindCSS"
+        ],
+        "link": "Visit Site",
+        "link_url": "https://linkun.vercel.app"
+    },
+    {
+        "img_src": "./projects/recallx.png",
+        "title": "RecallX",
+        "description": "Local-first CLI that archives your X bookmarks and likes with search, LLM tagging, analytics and data export.",
+        "tech_stack": [
+            "TypeScript",
+            "Node.js",
+            "SQLite",
+            "FTS5",
+            "Ollama"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/recallx"
+    },
+    {
+        "img_src": "./projects/soko.png",
+        "title": "Soko",
+        "description": "Agentic RAG file system built with LangGraph for semantic search, deduplication and question answering.",
+        "tech_stack": [
+            "Python",
+            "RAG",
+            "ChromaDB",
+            "LangGraph",
+            "Gemini API"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/soko"
+    },
+    {
+        "img_src": "./projects/duffer.png",
+        "title": "Duffer",
+        "description": "CLI tool that reads your Git diffs and writes clear, descriptive commit messages using local or cloud LLMs.",
+        "tech_stack": [
+            "Python",
+            "Ollama"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/duffer"
+    },
+    {
+        "img_src": "./projects/obsidian-brief.png",
+        "title": "Obsidian Brief",
+        "description": "Terminal tool that scans an Obsidian vault, summarizes notes with local AI and manages tasks in a calm TUI.",
+        "tech_stack": [
+            "Go",
+            "Bubble Tea",
+            "Ollama"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/obsidian-brief"
+    },
+    {
+        "img_src": "./projects/notion-brief.png",
+        "title": "Notion Brief",
+        "description": "TUI tool that pulls Notion page content, writes AI briefings and manages your daily tasks in one interface.",
+        "tech_stack": [
+            "Go",
+            "Ollama"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/notion-brief"
+    },
+    {
+        "img_src": "./projects/sloppy.png",
+        "title": "Sloppy",
+        "description": "AI text detector that labels writing as human or AI-generated using a fine-tuned BERT model with LoRA.",
+        "tech_stack": [
+            "Python",
+            "Hugging Face",
+            "PEFT/LoRA",
+            "Ollama",
+            "Wikipedia API"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/sloppy"
+    },
+    {
+        "img_src": "./projects/lura.png",
+        "title": "Lura",
+        "description": "Local RAG engine built on FAISS and GGUF models, with ingestion for many document formats and sources.",
+        "tech_stack": [
+            "Python",
+            "RAG",
+            "FAISS"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/lura"
+    },
+    {
+        "img_src": "./projects/pomo-tui.png",
+        "title": "Pomodoro TUI",
+        "description": "Keyboard-driven Pomodoro timer in Rust with a custom TUI, automatic session changes and saved settings.",
+        "tech_stack": [
+            "Rust"
+        ],
+        "link": "Download",
+        "link_url": "https://github.com/swayam-rajput/pomo-tui"
+    },
+    {
+        "img_src": "./projects/workconnect.png",
+        "title": "WorkConnect",
+        "description": "Django platform that connects residents with local vendors and makes community management much easier.",
+        "tech_stack": [
+            "Django",
+            "Python",
+            "Bootstrap",
+            "JavaScript"
+        ],
+        "link": "Source Code",
+        "link_url": "https://github.com/swayam-rajput/WorkConnect"
+    },
+    {
+        "img_src": "./projects/portfolio.png",
+        "title": "Portfolio Website",
+        "description": "Personal portfolio built with Next.js and TailwindCSS to showcase my projects, skills and experience online.",
+        "tech_stack": [
+            "JavaScript",
+            "TailwindCSS",
+            "NextJS"
+        ],
+        "link": "Visit Site",
+        "link_url": "https://github.com/swayam-rajput/portfolio"
+    },
+    {
+        "img_src": "./projects/pomodoro.png",
+        "title": "Pomodoro",
+        "description": "Simple Pomodoro web app built with Next.js and TailwindCSS to help you stay focused on a single task.",
+        "tech_stack": [
+            "JavaScript",
+            "TailwindCSS",
+            "NextJS"
+        ],
+        "link": "Visit Site",
+        "link_url": "https://swayam-rajput.github.io/pomodoro"
+    }
 ]
