@@ -1,11 +1,10 @@
-
 import Link from "next/link";
 import {
     GithubLogoIcon,
     ArrowBendUpRightIcon,
 } from "@phosphor-icons/react";
 
-export interface ProjectBarProps {
+export interface projectBarProps {
     img_src: string;
     title: string;
     description: string;
@@ -19,66 +18,75 @@ export const ProjectBar = ({
     description,
     link,
     link_url,
-}: ProjectBarProps) => {
+}: projectBarProps) => {
     const isGithub = link_url?.toLowerCase().includes("github");
 
     return (
-        <li className="group mr-2">
-            <div className="flex items-center gap-3 py-3">
+        <li className="group relative px-2">
+            {/* Background = foreground color (visible text color), hidden at bottom, grows UP on hover */}
+            <div className="absolute inset-x-0 bottom-0 h-0 bg-foreground/5 rounded-md transition-all duration-500 ease-[cubic-bezier(0.175, 0.885, 0.32, 1.275)] group-hover:h-full" />
+
+            {/* Content above background */}
+            <div className="relative z-10 flex items-center gap-3 py-2.5">
 
                 {/* Thumbnail */}
-                <div className="size-12 shrink-0 overflow-hidden rounded-sm border border-border/60 bg-muted/40">
+                <div className="size-11 shrink-0 overflow-hidden rounded border border-border/50 bg-muted/30 flex-shrink-0">
                     {img_src ? (
                         <img
                             src={img_src}
-                            alt={title}
+                            alt=""
                             loading="lazy"
-                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                         />
                     ) : (
-                        <div className="flex h-full w-full flex-col justify-center gap-1.5 p-2.5">
-                            <div className="h-1 w-3 rounded-full bg-muted-foreground/30" />
-                            <div className="h-px w-full bg-muted-foreground/20" />
-                            <div className="h-px w-3/4 bg-muted-foreground/20" />
+                        <div className="flex h-full w-full items-center justify-center">
+                            <div className="w-2 h-2 rounded-full bg-muted-foreground/30" />
                         </div>
                     )}
                 </div>
 
                 {/* Project details */}
                 <div className="min-w-0 flex-1">
-                    <div className=" text-base font-medium tracking-tight">
-                        {link_url ? (
-                            <Link
-                                href={link_url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="flex items-center gap-1"
-                            >
-                                {title}
+                    <div className="flex flex-col gap-0.5">
+                        {/* Title row */}
+                        <div className="flex items-center gap-1">
+                            {link_url ? (
+                                <Link
+                                    href={link_url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="flex items-center gap-1 transition-colors duration-200"
+                                    aria-label={`View ${title} on ${isGithub ? 'GitHub' : 'external site'}`}
+                                >
+                                    {/* Text: foreground → background on hover (inverts) */}
+                                    <span className="text-sm font-medium tracking-tight text-foreground transition-colors duration-300 ">
+                                        {title}
+                                    </span>
 
-                                {isGithub ? (
-                                    <GithubLogoIcon
-                                        className="size-4 opacity-0 transition-opacity group-hover:opacity-100"
+                                    {isGithub ? (
+                                        <GithubLogoIcon
+                                            className="size-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100 "
+                                            weight="regular"
+                                        />
+                                    ) : (
+                                        <ArrowBendUpRightIcon
+                                            className="size-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100 "
+                                            weight="regular"
+                                        />
+                                    )}
+                                </Link>
+                            ) : (
+                                <span className="text-sm font-medium tracking-tight text-foreground transition-colors duration-300 ">{title}</span>
+                            )}
+                        </div>
 
-                                    />
-                                ) : (
-                                  <ArrowBendUpRightIcon
-                                        className="size-4 opacity-0 transition-opacity group-hover:opacity-100"
-                                        weight="regular"
-                                    />
-                                )}
-                            </Link>
-                        ) : (
-                            title
-                        )}
+                        {/* Description */}
+                        <p
+                            className="truncate text-xs text-muted-foreground transition-colors duration-300 /70"
+                        >
+                            {description}
+                        </p>
                     </div>
-
-                    <p
-                        title={description}
-                        className="truncate line-clamp-2 text-sm text-muted-foreground"
-                    >
-                        {description}
-                    </p>
                 </div>
             </div>
         </li>
