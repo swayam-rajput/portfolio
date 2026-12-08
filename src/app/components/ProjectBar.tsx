@@ -16,7 +16,6 @@ export const ProjectBar = ({
     img_src,
     title,
     description,
-    link,
     link_url,
 }: projectBarProps) => {
     const isGithub = link_url?.toLowerCase().includes("github");
