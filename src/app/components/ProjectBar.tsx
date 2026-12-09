@@ -1,15 +1,17 @@
-import Link from "next/link";
-import {
-    GithubLogoIcon,
-    ArrowBendUpRightIcon,
-} from "@phosphor-icons/react";
+'use client'
+
+import Link from 'next/link'
+import { useEffect, useRef } from 'react'
+import { GithubLogoIcon, ArrowUpRightIcon } from '@phosphor-icons/react'
 
 export interface projectBarProps {
-    img_src: string;
-    title: string;
-    description: string;
-    link: string;
-    link_url: string;
+    img_src: string
+    title: string
+    description: string
+    link: string
+    link_url: string
+    /** Shown in the right-hand column. Optional, so existing usages keep working. */
+    year?: string | number
 }
 
 export const ProjectBar = ({
@@ -17,77 +19,123 @@ export const ProjectBar = ({
     title,
     description,
     link_url,
+    year,
 }: projectBarProps) => {
-    const isGithub = link_url?.toLowerCase().includes("github");
+    const isGithub = link_url?.toLowerCase().includes('github')
+    const Icon = isGithub ? GithubLogoIcon : ArrowUpRightIcon
+
+    // The preview card eases toward the cursor instead of snapping to it
+    const previewRef = useRef<HTMLDivElement>(null)
+    const pos = useRef({ x: 0, y: 0, tx: 0, ty: 0 })
+    const raf = useRef(0)
+
+    const apply = () => {
+        const p = pos.current
+        if (previewRef.current) {
+            previewRef.current.style.transform = `translate3d(${p.x}px, ${p.y}px, 0) translate(-50%, -50%)`
+        }
+    }
+
+    const loop = () => {
+        const p = pos.current
+        p.x += (p.tx - p.x) * 0.16
+        p.y += (p.ty - p.y) * 0.16
+        apply()
+        if (Math.abs(p.tx - p.x) > 0.1 || Math.abs(p.ty - p.y) > 0.1) {
+            raf.current = requestAnimationFrame(loop)
+        } else {
+            raf.current = 0
+        }
+    }
+
+    const onEnter = (e: React.PointerEvent) => {
+        if (e.pointerType !== 'mouse') return
+        // Start at the cursor so the card never flies in from the corner
+        pos.current = { x: e.clientX, y: e.clientY, tx: e.clientX, ty: e.clientY }
+        apply()
+    }
+
+    const onMove = (e: React.PointerEvent) => {
+        if (e.pointerType !== 'mouse') return
+        pos.current.tx = e.clientX+100
+        pos.current.ty = e.clientY
+        if (!raf.current) raf.current = requestAnimationFrame(loop)
+    }
+
+    useEffect(() => () => cancelAnimationFrame(raf.current), [])
+
+    const row = (
+        <>
+            <span className="flex min-w-0 items-center gap-1">
+                <span className="truncate text-[15px] font-medium tracking-tight text-foreground/45 transition-colors duration-300 group-hover:text-foreground">
+                    {title}
+                </span>
+                {link_url && (
+                    <Icon
+
+                        className="size-3.5  opacity-0 transition-all duration-300 group-hover:opacity-100"
+                    />
+                )}
+            </span>
+
+            <span className="hidden truncate text-sm text-foreground/30 sm:block">
+                {description}
+            </span>
+
+        </>
+    )
+
+    const rowClass =
+        'grid  py-3.5 outline-none '
 
     return (
-        <li className="group relative px-2">
-            {/* Background = foreground color (visible text color), hidden at bottom, grows UP on hover */}
-            <div className="absolute inset-x-0 bottom-0 h-0 bg-foreground/5 rounded-md transition-all duration-500 ease-[cubic-bezier(0.175, 0.885, 0.32, 1.275)] group-hover:h-full" />
+        <li
+            className="group relative"
+            onPointerEnter={onEnter}
+            onPointerMove={onMove}
+        >
+            {link_url ? (
+                <Link
+                    href={link_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={rowClass}
+                    aria-label={`View ${title} on ${isGithub ? 'GitHub' : 'external site'}`}
+                >
+                    {row}
+                </Link>
+            ) : (
+                <div className={rowClass}>{row}</div>
+            )}
 
-            {/* Content above background */}
-            <div className="relative z-10 flex items-center gap-3 py-2.5">
+            <div
+                ref={previewRef}
+                aria-hidden
+                className="pointer-events-none fixed left-0 top-0 z-50 hidden md:block"
+            >
+                <div className="h-46 w-88 scale-95 overflow-hidden rounded-xl opacity-0 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.3)] transition-[opacity,transform] duration-300 ease-out group-hover:scale-100 group-hover:opacity-100">
+                    <div className="relative h-full w-full bg-linear-to-br from-muted to-muted-foreground/30">
+                        {img_src && (
+                            <img
+                                src={img_src}
+                                alt=""
+                                decoding="async"
+                                className="h-24 object-cover"
+                            />
+                        )}
 
-                {/* Thumbnail */}
-                <div className="size-11 shrink-0 overflow-hidden rounded border border-border/50 bg-muted/30 flex-shrink-0">
-                    {img_src ? (
-                        <img
-                            src={img_src}
-                            alt=""
-                            loading="lazy"
-                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                        />
-                    ) : (
-                        <div className="flex h-full w-full items-center justify-center">
-                            <div className="w-2 h-2 rounded-full bg-muted-foreground/30" />
-                        </div>
-                    )}
-                </div>
-
-                {/* Project details */}
-                <div className="min-w-0 flex-1">
-                    <div className="flex flex-col gap-0.5">
-                        {/* Title row */}
-                        <div className="flex items-center gap-1">
-                            {link_url ? (
-                                <Link
-                                    href={link_url}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="flex items-center gap-1 transition-colors duration-200"
-                                    aria-label={`View ${title} on ${isGithub ? 'GitHub' : 'external site'}`}
-                                >
-                                    {/* Text: foreground → background on hover (inverts) */}
-                                    <span className="text-sm font-medium tracking-tight text-foreground transition-colors duration-300 ">
-                                        {title}
-                                    </span>
-
-                                    {isGithub ? (
-                                        <GithubLogoIcon
-                                            className="size-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100 "
-                                            weight="regular"
-                                        />
-                                    ) : (
-                                        <ArrowBendUpRightIcon
-                                            className="size-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100 "
-                                            weight="regular"
-                                        />
-                                    )}
-                                </Link>
-                            ) : (
-                                <span className="text-sm font-medium tracking-tight text-foreground transition-colors duration-300 ">{title}</span>
-                            )}
-                        </div>
-
-                        {/* Description */}
-                        <p
-                            className="truncate text-xs text-muted-foreground transition-colors duration-300 /70"
-                        >
-                            {description}
-                        </p>
+                        {/* Frosted title pill */}
+                        {/*<div className="absolute inset-0 flex items-center justify-center">
+                            <div className="flex items-center gap-2 rounded-2xl bg-white/25 py-2 pl-2 pr-3.5 text-sm font-medium text-white shadow-sm ring-1 ring-white/30 backdrop-blur-md">
+                                <span className="flex size-6 items-center justify-center rounded-md bg-white text-xs font-semibold text-black">
+                                    {title.charAt(0)}
+                                </span>
+                                {title}
+                            </div>
+                        </div>*/}
                     </div>
                 </div>
             </div>
         </li>
-    );
-};
+    )
+}
