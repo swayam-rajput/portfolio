@@ -57,7 +57,7 @@ export const ProjectBar = ({
 
     const onMove = (e: React.PointerEvent) => {
         if (e.pointerType !== 'mouse') return
-        pos.current.tx = e.clientX+100
+        pos.current.tx = e.clientX+150
         pos.current.ty = e.clientY
         if (!raf.current) raf.current = requestAnimationFrame(loop)
     }
@@ -67,18 +67,18 @@ export const ProjectBar = ({
     const row = (
         <>
             <span className="flex min-w-0 items-center gap-1">
-                <span className="truncate text-[15px] font-medium tracking-tight text-foreground/45 transition-colors duration-300 group-hover:text-foreground">
+                <span className="truncate text-[15px] font-medium tracking-tight text-foreground transition-colors duration-300 group-hover:text-foreground">
                     {title}
                 </span>
                 {link_url && (
                     <Icon
 
-                        className="size-3.5  opacity-0 transition-all duration-300 group-hover:opacity-100"
+                        className="size-3.5 opacity-0 transition-all duration-300 group-hover:opacity-100"
                     />
                 )}
             </span>
 
-            <span className="hidden truncate text-sm text-foreground/30 sm:block">
+            <span className="hidden truncate text-sm text-foreground/50 sm:block">
                 {description}
             </span>
 
@@ -90,8 +90,8 @@ export const ProjectBar = ({
 
     return (
         <li
-            className="group relative"
-            onPointerEnter={onEnter}
+        className="group relative opacity-100 transition-opacity duration-300 group-hover/projects:opacity-40 hover:!opacity-100"
+        onPointerEnter={onEnter}
             onPointerMove={onMove}
         >
             {link_url ? (

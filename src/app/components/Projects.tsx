@@ -40,7 +40,7 @@ export const Projects = ({ limit, compact = false }: Props) => {
 
         if (compact) {
             return (
-                <ul>
+                <ul className='group/projects '>
                     {visibleProjects.map((project) => (
                         <ProjectBar
                             key={project.title}
@@ -113,7 +113,7 @@ export const Projects = ({ limit, compact = false }: Props) => {
                         more
                     </h2>
 
-                    <ul>
+                    <ul className="">
                         {rest.map((project) => (
                           <ProjectBar
                                 key={project.title}
