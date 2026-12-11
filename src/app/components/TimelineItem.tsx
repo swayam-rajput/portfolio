@@ -1,123 +1,138 @@
 "use client";
 
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { CaretDownIcon, BriefcaseIcon, GraduationCapIcon } from "@phosphor-icons/react";
+import { useId, useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
+import { CaretDownIcon } from "@phosphor-icons/react";
 
 interface Prop {
     name: string;
     href: string;
     title: string;
-    logo: { src: string | null; type: string | null; alt: string }
+    logo: { src: string | null; type: string | null; alt: string };
     start: string;
     end?: string;
     description?: string[];
     links?: { name: string; href: string }[];
 }
 
-const TimelineItem = ({ name,href,title,logo,start,end,description,links }:Prop) => {
+const TimelineItem = ({
+    name,
+    href,
+    title,
+    logo,
+    start,
+    end,
+    description,
+    links,
+}: Prop) => {
     const [isOpen, setIsOpen] = useState(false);
-    const hasContent = (description && description.length > 0) || (links && links.length > 0);
+    const panelId = useId();
 
-    return (
-        <li className="relative ml-10 py-4">
-            <span className="absolute -left-16 top-4 flex items-center justify-center z-30 rounded-full ">
-            {
-                logo.src
-                ?
-                <span className={`relative flex shrink-0 overflow-hidden border rounded-full size-12 `}>
+    const hasContent =
+        (description && description.length > 0) || (links && links.length > 0);
+
+    const row = (
+        <>
+            <span className="flex min-w-0 items-baseline gap-2">
+                {/*{logo.src && (
                     <img
-                        className="aspect-square h-full scale-50 w-full bg-muted/50 object-contain"
-                        alt={logo.alt ?? "Logo"}
-                        src={logo.src ?? ""}
-                        loading="lazy"
+                        src={logo.src}
+                        alt={logo.alt}
+                        className="size-4 shrink-0 self-center rounded-[4px]"
                     />
-                </span>
-                :(
-                    <span className="relative flex pr-0.5 pt-0.5 overflow-hidden rounded-full aspect-square size-12 border dark:bg-muted bg-background justify-center items-center ">
-                        { logo.type == 'edu' ? <GraduationCapIcon strokeWidth={2} className="opacity-60 size-5"/> : <BriefcaseIcon strokeWidth={2} className="opacity-60 size-5"/>}
-                    </span>
-                )
-            }
+                )}*/}
+                <span className=" text-[15px] text-foreground">{name}</span>
+                <span className="truncate text-[14px] text-foreground/50">{title}</span>
+                {hasContent && (
+                    <motion.span
+                        initial={false}
+                        animate={{ rotate: isOpen ? 180 : 0 }}
+                        transition={{ type: "spring", stiffness: 480, damping: 28 }}
+                        className={`inline-flex shrink-0 self-center text-foreground/40 transition-opacity duration-200 group-hover:opacity-100 ${
+                            isOpen ? "opacity-100" : "opacity-0"
+                        }`}
+                    >
+                        <CaretDownIcon className="size-3" />
+                    </motion.span>
+                )}
             </span>
 
-            <div className="flex flex-1 flex-col mt-2 justify-start gap-1">
-                <div 
-                    className={`flex items-start justify-between ${hasContent ? 'cursor-pointer select-none' : ''}`}
-                    onClick={() => hasContent && setIsOpen(!isOpen)}
+            <span className="shrink-0 text-foreground/50 tabular-nums">
+                {start}
+                {(end || start) && " \u2013 "}
+                {end ?? "Present"}
+            </span>
+        </>
+    );
+
+    const rowClass =
+        "group flex w-full items-baseline justify-between gap-4 py-1 text-left text-[15px] outline-none focus-visible:underline";
+
+    return (
+        <li>
+            {hasContent ? (
+                <button
+                    type="button"
+                    className={`${rowClass} cursor-pointer`}
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    onClick={() => setIsOpen((o) => !o)}
                 >
-                    <div className="flex flex-col gap-1">
-                        <h2 className="font-medium leading-none">{name}</h2>
-                        <p className="text-[13.5px] opacity-60 mt-1">{title}</p>
+                    {row}
+                </button>
+            ) : href ? (
+                <Link
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={rowClass}
+                >
+                    {row}
+                </Link>
+            ) : (
+                <div className={rowClass}>{row}</div>
+            )}
 
-                        <div className="text-xs text-muted-foreground/90 mt-1">
-                            {start && end ?
-                                (<>
-                                    <span>{start}</span>
-                                    <span> — </span>
-                                    <span>{end}</span>
-                                    {/* add duration in months */}
-
-                                </>)
-                                : <span></span>
-                            }
-                        </div>
-                    </div>
-                    
-                    {hasContent && (
-                        <motion.span
-                            initial={false}
-                            animate={{ rotate: isOpen ? 180 : 0 }}
-                            transition={{ type: "spring", stiffness: 480, damping: 28 }}
-                            className="inline-flex size-8 shrink-0 items-center justify-center text-muted-foreground mt-1"
-                        >
-                            <CaretDownIcon className="size-4" />
-                        </motion.span>
-                    )}
-                </div>
-
-                {hasContent && (
-                    <motion.div
-                        initial={false}
-                        animate={{
-                            height: isOpen ? "auto" : 0,
-                            opacity: isOpen ? 1 : 0,
-                        }}
-                        transition={{
-                            height: { duration: 0.3, ease: "easeOut" },
-                            opacity: { duration: 0.2, ease: "easeOut" },
-                        }}
-                        className="overflow-hidden"
-                    >
-                        <div>
-                            {description && (
-                                <ul className="ml-4 opacity-50 list-outside list-disc">
-                                    {description.map((desc, i) => (
-                                    <li key={i} className="pr-8 text-sm dark:prose-invert">
-                                        {desc}
-                                    </li>
-                                    ))}
-                                </ul>
-                            )}
-                            {links && links.length > 0 && (
-                                <div className=" flex flex-row flex-wrap items-start gap-2 pb-1" onClick={(e) => e.stopPropagation()}>
-                                {links?.map((link, idx) => (
-                                    <Link href={link.href} target="_blank" key={idx} className="flex">
-                                        <Button className="shadow-sm h-7 text-xs  border " variant={"default"} size={"sm"}>
-                                            {link.name}
-                                        </Button>
+            {hasContent && (
+                <motion.div
+                    id={panelId}
+                    initial={false}
+                    animate={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
+                    transition={{
+                        height: { duration: 0.3, ease: "easeOut" },
+                        opacity: { duration: 0.2, ease: "easeOut" },
+                    }}
+                    className="overflow-hidden"
+                    // keeps collapsed links out of the tab order
+                    inert={!isOpen}
+                >
+                    <div className="flex flex-col gap-2 pb-2 pt-1 text-sm text-foreground/50">
+                        {description?.map((desc, i) => (
+                            <p key={i} className="pl-4 max-w-prose">
+                                {desc}
+                            </p>
+                        ))}
+                        {links && links.length > 0 && (
+                            <div className="flex flex-wrap gap-x-4 gap-y-1">
+                                {links.map((link) => (
+                                    <Link
+                                        key={link.href}
+                                        href={link.href}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="text-foreground underline-offset-4 hover:underline"
+                                    >
+                                        {link.name}
                                     </Link>
                                 ))}
-                                </div>
-                            )}
-                        </div>
-                    </motion.div>
-                )}
-            </div>
+                            </div>
+                        )}
+                    </div>
+                </motion.div>
+            )}
         </li>
-    )
-}
+    );
+};
 
-export default TimelineItem
+export default TimelineItem;

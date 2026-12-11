@@ -9,23 +9,24 @@
                 "type": "work",
                 "alt": "ANIX"
             },
-            "start": "July 2026",
-            "end": "Present",
+            "start": "July 26",
+            "end": "Nov 26",
             "description": [
-                
+              "Developed Akili, an AI-powered platform assistant using RAG and Agentic RAG with Ollama, FastAPI, and PostgreSQL for intelligent knowledge retrieval and dynamic course discovery.",
+              "Implemented tool-based agent orchestration, integrated the Next.js frontend, and configured Docker-based deployment for the AI assistant."
             ]
         },
         {
             "name": "Technosoft Software Solutions",
             "href": "",
-            "title": "Full Stack Web Developer Intern",
+            "title": "SWE Intern",
             "logo": {
                 "src": "",
                 "type": "work",
                 "alt": "TSS"
             },
-            "start": "Jan 2026",
-            "end": "Apr 2026",
+            "start": "Jan 26",
+            "end": "Apr 26",
             "description": [
                 "Developed full-stack web applications using React, Node.js, and MySQL.",
                 "Implemented authentication, CRUD operations, API Integration and real-world software development workflows."
@@ -34,14 +35,14 @@
         {
             "name": "Compilers Technologies",
             "href": "",
-            "title": "Java Developer (Intern)",
+            "title": "Java Developer Intern",
             "logo": {
                 "src":"",
                 "type":"work",
                 "alt":"CT"
             },
-            "start": "Jun 2023",
-            "end": "Jul 2023",
+            "start": "Jun 23",
+            "end": "Jul 23",
             "description": [
                 "Developed a multi-window GUI application in Java, gaining hands-on experience in Swing and JDBC for building interactive graphical interfaces.",
                 "Received mentorship from experienced Java professionals, strengthening skills for real-world Java development."
@@ -52,28 +53,28 @@
         {
             "name":"Bachelors in Artificial Intelligence and Data Science",
             "href":"",
-            "title":"2024 - 2027",
+            "title":"",
             "logo":{
                 "src":"",
                 "type":"edu",
                 "alt":""
             },
-                
-            "start":"",
-            "end":"",
+
+            "start":"2024",
+            "end":"2027",
             "description":[]
         },
         {
             "name":"Diploma in Computer Engineering",
             "href":"",
-            "title":"2022 - 2024",
+            "title":"",
             "logo":{
                 "src":"",
                 "type":"edu",
                 "alt":""
             },
-            "start":"",
-            "end":"",
+            "start":"2022",
+            "end":"2024",
             "description":[],
             "links":[
                 {
