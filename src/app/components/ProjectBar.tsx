@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useEffect, useRef } from 'react'
 import { GithubLogoIcon, ArrowUpRightIcon } from '@phosphor-icons/react'
-
+import { HighlightItem } from '@/components/ui/highlight'
 export interface projectBarProps {
     img_src: string
     title: string
@@ -48,16 +48,18 @@ export const ProjectBar = ({
         }
     }
 
+    const OFFSET_X = 150
+
     const onEnter = (e: React.PointerEvent) => {
         if (e.pointerType !== 'mouse') return
-        // Start at the cursor so the card never flies in from the corner
-        pos.current = { x: e.clientX, y: e.clientY, tx: e.clientX, ty: e.clientY }
+        const x = e.clientX + OFFSET_X
+        pos.current = { x, y: e.clientY, tx: x, ty: e.clientY }
         apply()
     }
 
     const onMove = (e: React.PointerEvent) => {
         if (e.pointerType !== 'mouse') return
-        pos.current.tx = e.clientX+150
+        pos.current.tx = e.clientX + OFFSET_X
         pos.current.ty = e.clientY
         if (!raf.current) raf.current = requestAnimationFrame(loop)
     }
@@ -86,13 +88,15 @@ export const ProjectBar = ({
     )
 
     const rowClass =
-        'grid  py-3.5 outline-none '
+        'grid px-3 py-3.5 outline-none'
 
-    return (
+  return (
+      <HighlightItem >
+
         <li
-        className="group relative opacity-100 transition-opacity duration-300 group-hover/projects:opacity-40 hover:!opacity-100"
+        className="group relative opacity-100 transition-opacity group-hover/projects:opacity-40 hover:!opacity-100"
         onPointerEnter={onEnter}
-            onPointerMove={onMove}
+        onPointerMove={onMove}
         >
             {link_url ? (
                 <Link
@@ -113,8 +117,8 @@ export const ProjectBar = ({
                 aria-hidden
                 className="pointer-events-none fixed left-0 top-0 z-50 hidden md:block"
             >
-                <div className="h-46 w-88 scale-95 overflow-hidden rounded-xl opacity-0 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.3)] transition-[opacity,transform] duration-300 ease-out group-hover:scale-100 group-hover:opacity-100">
-                    <div className="relative h-full w-full bg-linear-to-br from-muted to-muted-foreground/30">
+                <div className="h-46 w-88 scale-95 overflow-hidden rounded-xl opacity-0 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.3)] transition-[opacity,transform]  ease-out group-hover:scale-100 group-hover:opacity-100">
+                    <div className="relative h-full w-full  from-muted to-muted-foreground/30">
                         {img_src && (
                             <img
                                 src={img_src}
@@ -137,5 +141,7 @@ export const ProjectBar = ({
                 </div>
             </div>
         </li>
+      </HighlightItem>
+
     )
 }
