@@ -107,7 +107,7 @@ const TimelineItem = ({
                     // keeps collapsed links out of the tab order
                     inert={!isOpen}
                 >
-                    <div className="flex flex-col gap-2 pb-2 pt-1 text-sm text-foreground/50">
+                    <div className="flex flex-col gap-2 pb-2 pt-1 text-[13px] leading-tight text-foreground/50">
                         {description?.map((desc, i) => (
                             <p key={i} className="pl-4 max-w-prose">
                                 {desc}

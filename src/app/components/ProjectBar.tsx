@@ -68,28 +68,34 @@ export const ProjectBar = ({
 
     const row = (
         <>
-            <span className="flex min-w-0 items-center gap-1">
-                <span className="truncate text-[15px] font-medium tracking-tight text-foreground transition-colors duration-300 group-hover:text-foreground">
+            <span className="flex items-center gap-1">
+                <span className="text-[15px] font-medium tracking-tight text-foreground">
                     {title}
                 </span>
                 {link_url && (
-                    <Icon
-
-                        className="size-3.5 opacity-0 transition-all duration-300 group-hover:opacity-100"
-                    />
+                    <Icon className="size-3.5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                 )}
             </span>
 
-            <span className="hidden truncate text-sm text-foreground/50 sm:block">
-                {description}
+            {/* 0fr -> 1fr animates the row open without measuring heights */}
+            <span
+                className="
+                    grid grid-rows-[0fr] opacity-0
+                    transition-[grid-template-rows,opacity] duration-300 ease-out
+                    group-hover:grid-rows-[1fr] group-hover:opacity-100
+                    group-focus-within:grid-rows-[1fr] group-focus-within:opacity-100
+                    [@media(hover:none)]:grid-rows-[1fr] [@media(hover:none)]:opacity-100
+                "
+            >
+                <span className="min-h-0 overflow-hidden text-sm text-foreground/50">
+                    <span className="block pt-0.5">{description}</span>
+                </span>
             </span>
-
         </>
     )
 
     const rowClass =
-        'grid px-3 py-3.5 outline-none'
-
+        'flex flex-col py-0.5 group-hover:py-2 outline-none transition-transform  ease-out group-hover:translate-x-4 group-focus-within:translate-x-2'
   return (
       <HighlightItem >
 

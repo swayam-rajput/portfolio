@@ -42,7 +42,7 @@ export const Projects = ({ limit, compact = false }: Props) => {
         if (compact) {
             return (
               <ul className='group/projects '>
-              <Highlight className="rounded-lg focus-visible:bg-background/10" hover mode='parent' controlledItems>
+              <Highlight   forceUpdateBounds className="rounded-lg focus-visible:bg-background/10" hover mode='parent' controlledItems>
 
                     {visibleProjects.map((project) => (
                         <ProjectBar
