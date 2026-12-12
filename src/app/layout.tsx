@@ -11,11 +11,11 @@ import { ReactLenis } from "@/lib/lenis";
 // import { KoiPond } from "./components/KoiPond";
 export const metadata: Metadata = {
     metadataBase: new URL("https://swayamrajput.vercel.app"),
-    title: "Swayam Rajput | Porfolio",
-    description: "AI Engineer | SWE",
+    title: "Swayam Rajput",
+    description: "AI Engineer | SWE | Product Design",
     openGraph:{
         title: "Swayam Rajput",
-        description: "AI Engineer · Software Engineer",
+        description: "AI Engineer · Software Engineer · Product Design",
         url: "https://swayamrajput.vercel.app",
         siteName: "Portfolio",
         images: [
