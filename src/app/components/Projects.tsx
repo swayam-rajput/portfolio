@@ -1,7 +1,7 @@
 import data from "../data/projects.json";
 import { ProjectCard } from "./ProjectCard";
 import { useState } from "react";
-import { ProjectBar } from "./ProjectBar";
+import { ProjectBar, ProjectPreview } from "./ProjectBar";
 import { Highlight } from "@/components/ui/highlight";
 
 export interface Project {
@@ -40,18 +40,21 @@ export const Projects = ({ limit, compact = false }: Props) => {
         const visibleProjects = projects.slice(0, limit);
 
         if (compact) {
-            return (
-              <ul className='group/projects '>
-              <Highlight exitDelay={-0.55}  forceUpdateBounds className="rounded-lg focus-visible:bg-background/10" hover mode='parent' controlledItems>
+          return (
+              <ProjectPreview>
 
-                    {visibleProjects.map((project) => (
-                        <ProjectBar
-                            key={project.title}
-                            {...project}
-                        />
-                    ))}
-              </Highlight>
-              </ul>
+                <ul className='group/projects '>
+                <Highlight exitDelay={-0.55}  forceUpdateBounds className="rounded-lg focus-visible:bg-background/10" hover mode='parent' controlledItems>
+
+                      {visibleProjects.map((project) => (
+                          <ProjectBar
+                              key={project.title}
+                              {...project}
+                          />
+                      ))}
+                </Highlight>
+                </ul>
+              </ProjectPreview>
             );
         }
 
