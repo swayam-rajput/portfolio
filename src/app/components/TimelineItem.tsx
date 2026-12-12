@@ -34,7 +34,8 @@ const TimelineItem = ({
 
     const row = (
         <>
-            <span className="flex min-w-0 items-baseline gap-2">
+            {/* phones: name + caret, title underneath. sm up: one line */}
+            <span className="flex min-w-0 flex-wrap items-baseline gap-x-2 sm:flex-nowrap">
                 {/*{logo.src && (
                     <img
                         src={logo.src}
@@ -42,14 +43,16 @@ const TimelineItem = ({
                         className="size-4 shrink-0 self-center rounded-[4px]"
                     />
                 )}*/}
-                <span className=" text-[15px] text-foreground">{name}</span>
-                <span className="truncate text-[14px] text-foreground/50">{title}</span>
+                <span className="order-1 text-[15px] text-foreground">{name}</span>
+                <span className="order-3 w-full min-w-0 text-[14px] text-foreground/50 sm:order-2 sm:w-auto sm:truncate">
+                    {title}
+                </span>
                 {hasContent && (
                     <motion.span
                         initial={false}
                         animate={{ rotate: isOpen ? 180 : 0 }}
                         transition={{ type: "spring", stiffness: 480, damping: 28 }}
-                        className={`inline-flex shrink-0 self-center text-foreground/40 transition-opacity duration-200 group-hover:opacity-100 ${
+                        className={`order-2 inline-flex shrink-0 self-center text-foreground/40 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100 sm:order-3 [@media(hover:none)]:opacity-100 ${
                             isOpen ? "opacity-100" : "opacity-0"
                         }`}
                     >
@@ -58,7 +61,7 @@ const TimelineItem = ({
                 )}
             </span>
 
-            <span className="shrink-0 text-foreground/50 tabular-nums">
+            <span className="whitespace-nowrap text-[13px] text-foreground/50 tabular-nums sm:text-[15px]">
                 {start}
                 {(end || start) && " \u2013 "}
                 {end ?? "Present"}
@@ -67,7 +70,7 @@ const TimelineItem = ({
     );
 
     const rowClass =
-        "group flex w-full items-baseline justify-between gap-4 py-1 text-left text-[15px] outline-none focus-visible:underline";
+        "group grid w-full grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 py-2 text-left text-[15px] outline-none focus-visible:underline sm:gap-x-4 sm:py-1";
 
     return (
         <li>
@@ -107,21 +110,21 @@ const TimelineItem = ({
                     // keeps collapsed links out of the tab order
                     inert={!isOpen}
                 >
-                    <div className="flex flex-col gap-2 pb-2 pt-1 text-[13px] leading-tight text-foreground/50">
+                    <div className="flex flex-col gap-2 pb-3 pt-1 text-[13px] leading-normal text-foreground/50 sm:pb-2 sm:leading-tight">
                         {description?.map((desc, i) => (
-                            <p key={i} className="pl-4 max-w-prose">
+                            <p key={i} className="max-w-prose break-words sm:pl-4">
                                 {desc}
                             </p>
                         ))}
                         {links && links.length > 0 && (
-                            <div className="flex flex-wrap gap-x-4 gap-y-1">
+                            <div className="flex flex-wrap gap-x-4 gap-y-1 sm:pl-4">
                                 {links.map((link) => (
                                     <Link
                                         key={link.href}
                                         href={link.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="text-foreground underline-offset-4 hover:underline"
+                                        className="py-1 text-foreground underline underline-offset-4 sm:py-0 sm:no-underline sm:hover:underline"
                                     >
                                         {link.name}
                                     </Link>
