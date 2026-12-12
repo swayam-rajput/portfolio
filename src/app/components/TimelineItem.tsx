@@ -43,11 +43,11 @@ const TimelineItem = ({
                         className="size-4 shrink-0 self-center rounded-[4px]"
                     />
                 )}*/}
-                <span className="order-1 text-[15px] text-foreground">{name}</span>
+                <span className="order-1 text-[15px] group-hover:opacity-70 text-foreground">{name}</span>
                 <span className="order-3 w-full min-w-0 text-[14px] text-foreground/50 sm:order-2 sm:w-auto sm:truncate">
                     {title}
                 </span>
-                {hasContent && (
+                {/*{hasContent && (
                     <motion.span
                         initial={false}
                         animate={{ rotate: isOpen ? 180 : 0 }}
@@ -58,7 +58,7 @@ const TimelineItem = ({
                     >
                         <CaretDownIcon className="size-3" />
                     </motion.span>
-                )}
+                )}*/}
             </span>
 
             <span className="whitespace-nowrap text-[13px] text-foreground/50 tabular-nums sm:text-[15px]">
@@ -70,7 +70,7 @@ const TimelineItem = ({
     );
 
     const rowClass =
-        "group grid w-full grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 py-2 text-left text-[15px] outline-none focus-visible:underline sm:gap-x-4 sm:py-1";
+        "group grid w-full transition-opacity grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 py-2 text-left text-[15px] outline-none focus-visible:underline sm:gap-x-4 sm:py-1";
 
     return (
         <li>
