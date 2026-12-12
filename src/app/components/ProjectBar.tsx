@@ -48,19 +48,21 @@ export const ProjectBar = ({
         }
     }
 
-    const OFFSET_X = 150
+    const OFFSET_X = 120
+    const OFFSET_Y = -60
 
     const onEnter = (e: React.PointerEvent) => {
         if (e.pointerType !== 'mouse') return
         const x = e.clientX + OFFSET_X
-        pos.current = { x, y: e.clientY, tx: x, ty: e.clientY }
+        const y = e.clientY + OFFSET_Y
+        pos.current = { x, y: y, tx: x, ty: e.clientY }
         apply()
     }
 
     const onMove = (e: React.PointerEvent) => {
         if (e.pointerType !== 'mouse') return
         pos.current.tx = e.clientX + OFFSET_X
-        pos.current.ty = e.clientY
+        pos.current.ty = e.clientY + OFFSET_Y
         if (!raf.current) raf.current = requestAnimationFrame(loop)
     }
 
@@ -133,16 +135,6 @@ export const ProjectBar = ({
                                 className="h-24 object-cover"
                             />
                         )}
-
-                        {/* Frosted title pill */}
-                        {/*<div className="absolute inset-0 flex items-center justify-center">
-                            <div className="flex items-center gap-2 rounded-2xl bg-white/25 py-2 pl-2 pr-3.5 text-sm font-medium text-white shadow-sm ring-1 ring-white/30 backdrop-blur-md">
-                                <span className="flex size-6 items-center justify-center rounded-md bg-white text-xs font-semibold text-black">
-                                    {title.charAt(0)}
-                                </span>
-                                {title}
-                            </div>
-                        </div>*/}
                     </div>
                 </div>
             </div>
