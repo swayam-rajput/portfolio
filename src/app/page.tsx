@@ -102,7 +102,7 @@ export default function Home() {
                                 <Link href={'/projects'} className="flex w-full group justify-between">
                                     <div className="  items-center flex  gap-3">
                                         {/*<p className="text-2xl opacity-80 group-hover:opacity-85 dark:opacity-100 dark:group-hover:opacity-70 transition-all font-bold"><TerminalIcon/></p>*/}
-                                        <p className="text-lg opacity-80 group-hover:opacity-100 font-medium dark:opacity-100  transition-all  dark:group-hover:opacity-70"> Projects</p>
+                                        <p className="text-lg opacity-80 text-muted-foreground group-hover:opacity-100 font-medium dark:opacity-100  transition-all  dark:group-hover:opacity-70"> Projects</p>
                                     </div>
                                     <p className="group-hover:translate-x-1.5 text-2xl opacity-80 scale-90  group-hover:opacity-85 dark:opacity-100 dark:group-hover:opacity-70 transition-all  "><ArrowRight /></p>
 
@@ -115,7 +115,7 @@ export default function Home() {
                     <div className="flex gap-6 mb-4 z-0 sm:mx-0 mx-2 flex-col">
                         <span className="flex gap-2 flex-row items-center">
 
-                            <span className=" font-medium flex items-center text-xl">Tech Stack </span>
+                            <span className=" font-medium flex items-center text-muted-foreground text-xl">Tech Stack </span>
 
                         </span>
                         <TechStack/>

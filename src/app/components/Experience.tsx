@@ -32,7 +32,7 @@ const Experience = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.12 }}
-            className="text-lg"
+            className="text-lg text-muted-foreground"
           >
             {sections[active].label}
           </motion.span>
