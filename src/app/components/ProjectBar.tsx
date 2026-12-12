@@ -97,7 +97,7 @@ export const ProjectBar = ({
     )
 
     const rowClass =
-        'flex flex-col py-0.5 group-hover:py-2 outline-none transition-transform  ease-out group-hover:translate-x-4 group-focus-within:translate-x-2'
+        'flex cursor-none flex-col py-0.5 group-hover:py-2 outline-none transition-transform  ease-out group-hover:translate-x-4 group-focus-within:translate-x-2'
   return (
       <HighlightItem >
 
