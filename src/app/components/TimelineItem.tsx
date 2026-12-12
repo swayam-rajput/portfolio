@@ -3,7 +3,6 @@
 import { useId, useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
-import { CaretDownIcon } from "@phosphor-icons/react";
 
 interface Prop {
     name: string;
@@ -20,7 +19,6 @@ const TimelineItem = ({
     name,
     href,
     title,
-    logo,
     start,
     end,
     description,
