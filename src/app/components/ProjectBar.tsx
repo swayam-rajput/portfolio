@@ -8,10 +8,12 @@ import { HighlightItem } from '@/components/ui/highlight'
 export interface projectBarProps {
     img_src: string
     title: string
+    /** Short line shown on the right side of the row. */
+    tagline?: string
     description: string
     link: string
     link_url: string
-    /** Shown in the right-hand column. Optional, so existing usages keep working. */
+    /** Optional, so existing usages keep working. */
     year?: string | number
 }
 
@@ -120,6 +122,7 @@ export const ProjectPreview = ({ children }: { children: React.ReactNode }) => {
 export const ProjectBar = ({
     img_src,
     title,
+    tagline,
     description,
     link_url,
     year,
@@ -135,12 +138,18 @@ export const ProjectBar = ({
 
     const row = (
         <>
-            <span className="flex items-center gap-1">
-                <span className="text-[15px] font-medium tracking-tight text-foreground">
-                    {title}
+            <span className="flex items-center justify-between gap-4">
+                <span className="flex items-center gap-1">
+                    <span className="text-[15px] font-medium tracking-tight text-foreground">
+                        {title}
+                    </span>
+                    {link_url && (
+                        <Icon className="size-3.5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                    )}
                 </span>
-                {link_url && (
-                    <Icon className="size-3.5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+
+                {tagline && (
+                    <span className="text-right text-sm pr-4 group-hover:opacity-0 text-foreground/50">{tagline}</span>
                 )}
             </span>
 
@@ -165,7 +174,7 @@ export const ProjectBar = ({
         'flex cursor-none flex-col py-0.5 group-hover:py-2 outline-none transition-transform  ease-out group-hover:translate-x-4 group-focus-within:translate-x-2'
 
     return (
-        <HighlightItem>
+        <HighlightItem forceUpdateBounds>
             <li
                 className="group relative opacity-100 transition-opacity group-hover/projects:opacity-40 hover:!opacity-100"
                 onPointerEnter={(e) => preview?.show(img_src, e)}
