@@ -9,8 +9,8 @@
                 "type": "work",
                 "alt": "ANIX"
             },
-            "start": "July 26",
-            "end": "Nov 26",
+            "start": "July 2026",
+            "end": "Nov 2026",
             "description": [
               "Developed Akili, an AI-powered platform assistant using RAG and Agentic RAG with Ollama, FastAPI, and PostgreSQL for intelligent knowledge retrieval and dynamic course discovery.",
               "Implemented tool-based agent orchestration, integrated the Next.js frontend, and configured Docker-based deployment for the AI assistant."
@@ -25,8 +25,8 @@
                 "type": "work",
                 "alt": "TSS"
             },
-            "start": "Jan 26",
-            "end": "Apr 26",
+            "start": "Jan 2026",
+            "end": "Apr 2026",
             "description": [
                 "Developed full-stack web applications using React, Node.js, and MySQL.",
                 "Implemented authentication, CRUD operations, API Integration and real-world software development workflows."
@@ -41,8 +41,8 @@
                 "type":"work",
                 "alt":"CT"
             },
-            "start": "Jun 23",
-            "end": "Jul 23",
+            "start": "Jun 2023",
+            "end": "Jul 2023",
             "description": [
                 "Developed a multi-window GUI application in Java, gaining hands-on experience in Swing and JDBC for building interactive graphical interfaces.",
                 "Received mentorship from experienced Java professionals, strengthening skills for real-world Java development."

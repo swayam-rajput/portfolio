@@ -149,7 +149,7 @@ export const ProjectBar = ({
                 </span>
 
                 {tagline && (
-                    <span className="text-right text-sm pr-4 group-hover:opacity-0 text-foreground/50">{tagline}</span>
+                    <span className="text-right text-sm pr-4 group-hover:opacity-0 text-foreground/60">{tagline}</span>
                 )}
             </span>
 
@@ -171,7 +171,7 @@ export const ProjectBar = ({
     )
 
     const rowClass =
-        'flex cursor-none flex-col py-0.5 group-hover:py-2 outline-none transition-transform  ease-out group-hover:translate-x-4 group-focus-within:translate-x-2'
+        'flex flex-col py-0.5 group-hover:py-2 outline-none transition-transform  ease-out group-hover:translate-x-4 group-focus-within:translate-x-2'
 
     return (
         <HighlightItem forceUpdateBounds>

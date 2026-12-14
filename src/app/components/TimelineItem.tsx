@@ -3,7 +3,7 @@
 import { useId, useState } from "react";
 import Link from "next/link";
 import { motion } from "motion/react";
-
+import { HighlightItem } from '@/components/ui/highlight';
 interface Prop {
     name: string;
     href: string;
@@ -31,8 +31,7 @@ const TimelineItem = ({
         (description && description.length > 0) || (links && links.length > 0);
 
     const row = (
-        <>
-            {/* phones: name + caret, title underneath. sm up: one line */}
+      <>
             <span className="flex min-w-0 flex-wrap items-baseline gap-x-2 sm:flex-nowrap">
                 {/*{logo.src && (
                     <img
@@ -45,33 +44,26 @@ const TimelineItem = ({
                 <span className="order-3 w-full min-w-0 text-[14px] text-foreground/50 sm:order-2 sm:w-auto sm:truncate">
                     {title}
                 </span>
-                {/*{hasContent && (
-                    <motion.span
-                        initial={false}
-                        animate={{ rotate: isOpen ? 180 : 0 }}
-                        transition={{ type: "spring", stiffness: 480, damping: 28 }}
-                        className={`order-2 inline-flex shrink-0 self-center text-foreground/40 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100 sm:order-3 [@media(hover:none)]:opacity-100 ${
-                            isOpen ? "opacity-100" : "opacity-0"
-                        }`}
-                    >
-                        <CaretDownIcon className="size-3" />
-                    </motion.span>
-                )}*/}
+
             </span>
 
-            <span className="whitespace-nowrap text-[13px] text-foreground/50 tabular-nums sm:text-[15px]">
+            <span className="whitespace-nowrap text-[12px] text-foreground/50 tabular-nums sm:text-[13px]">
                 {start}
                 {(end || start) && " \u2013 "}
                 {end ?? "Present"}
             </span>
+
+            {/* phones: name + caret, title underneath. sm up: one line */}
         </>
     );
 
     const rowClass =
-        "group grid w-full transition-opacity grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 py-2 text-left text-[15px] outline-none focus-visible:underline sm:gap-x-4 sm:py-1";
+        "grid w-full transition-all grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3 py-2 text-left text-[15px] outline-none focus-visible:underline sm:gap-x-4 sm:py-1 group-hover/tl:translate-x-3 group-hover/tl:pr-6 ";
 
-    return (
-        <li>
+  return (
+
+        <li className="group/tl">
+          <HighlightItem >
             {hasContent ? (
                 <button
                     type="button"
@@ -93,7 +85,8 @@ const TimelineItem = ({
                 </Link>
             ) : (
                 <div className={rowClass}>{row}</div>
-            )}
+        )}
+          </HighlightItem>
 
             {hasContent && (
                 <motion.div

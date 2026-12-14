@@ -1,5 +1,5 @@
 import TimelineItem from "./TimelineItem";
-
+import { Highlight } from '@/components/ui/highlight';
 interface Prop{
     info:Object[]
 }
@@ -10,6 +10,7 @@ export const Timeline = ({info}:Prop) => {
             <div className="rounded-xl bg-card dark:bg-[#18181b] text-card-foreground shadow">
                 <div className="p-0">
                     <ul className=" pr-4 gap-8 -z-40">
+                  <Highlight mode='parent' className='rounded-lg focus-visible:bg-background/10' hover exitDelay={-.6} >
                         {info.map((data,idx)=>(
                             <TimelineItem name={""} href={""} title={""} logo={{
                                 src: "",
@@ -18,6 +19,7 @@ export const Timeline = ({info}:Prop) => {
                             }} start={""} key={idx} {...data}/>
 
                         ))}
+                  </Highlight>
                     </ul>
                 </div>
             </div>
