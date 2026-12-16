@@ -149,7 +149,7 @@ export const ProjectBar = ({
                 </span>
 
                 {tagline && (
-                    <span className="text-right text-sm pr-4 group-hover:opacity-0 text-foreground/60">{tagline}</span>
+                    <span className="text-right sm:block  text-sm pr-4 group-hover:opacity-0 text-foreground/60">{tagline}</span>
                 )}
             </span>
 
@@ -163,7 +163,7 @@ export const ProjectBar = ({
                     [@media(hover:none)]:grid-rows-[1fr] [@media(hover:none)]:opacity-100
                 "
             >
-                <span className="min-h-0 overflow-hidden text-sm text-foreground/50">
+                <span className="min-h-0 overflow-hidden hidden sm:block text-sm text-foreground/50">
                     <span className="block pt-0.5">{description}</span>
                 </span>
             </span>
