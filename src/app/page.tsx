@@ -100,9 +100,10 @@ export default function Home() {
                     <div className="flex flex-col mt-2 mb-6 md:px-0 px-2 gap-6">
                             <div className="flex flex-row items-center justify-between">
                                 <Link href={'/projects'} className="flex w-full group justify-between">
-                                    <div className="  items-center flex  gap-3">
+                                    <div className="  items-center flex  gap-1">
                                         {/*<p className="text-2xl opacity-80 group-hover:opacity-85 dark:opacity-100 dark:group-hover:opacity-70 transition-all font-bold"><TerminalIcon/></p>*/}
-                                        <p className="text-lg opacity-80 text-muted-foreground group-hover:opacity-100 font-medium dark:opacity-100  transition-all  dark:group-hover:opacity-70"> Projects</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="18" className="fill-muted-foreground" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M5 5h16v10H7V9h10v2H9v2h10V7H5v10h14v2H3V5z"/></svg>
+                                          <p className="text-lg opacity-80 text-muted-foreground group-hover:opacity-100 font-medium dark:opacity-100  transition-all  dark:group-hover:opacity-70"> Projects</p>
                                     </div>
                                     <p className="group-hover:translate-x-1.5 text-2xl opacity-80 scale-90  group-hover:opacity-85 dark:opacity-100 dark:group-hover:opacity-70 transition-all  "><ArrowRight /></p>
 
