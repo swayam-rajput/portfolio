@@ -32,12 +32,16 @@ const Experience = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.12 }}
-            className="text-lg text-muted-foreground"
+            className="text-lg flex text-muted-foreground items-center gap-1"
           >
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+            {sections[active].label === 'Education' ? <path fill="currentColor" d="M3 3h8v2H3v12h8V5h2v12h8V5h-8V3h10v16H13v2h-2v-2H1V3zm16 7h-4v2h4zm-4-3h4v2h-4zm2 6h-2v2h2z" /> :<path fill="currentColor" d="M5 2h16v20H3V2zm14 18V4H5v16zM7 6h10v2H7zm10 4H7v2h10zM7 14h7v2H7z"/>
+            }
+            </svg>
             {sections[active].label}
           </motion.span>
         </AnimatePresence>
-        <ArrowsLeftRightIcon className="size-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100 [@media(hover:none)]:opacity-100" />
+        {/*<ArrowsLeftRightIcon className="size-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-visible:opacity-100 [@media(hover:none)]:opacity-100" />*/}
       </button>
 
       <AnimatePresence mode="wait" initial={false}>
