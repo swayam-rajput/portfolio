@@ -1,13 +1,11 @@
 'use client'
 
 import {Projects} from "@/app/components/Projects";
-import AnimationWrapper from "@/components/ui/animwrapper";
-import { TerminalIcon } from "lucide-react";
 
 const page = () => {
     return (
 		<div className="mt-8 px-2 flex flex-col gap-8 pb-16 ">
-			<h1 className="font-spacegrotesk text-3xl flex items-center gap-2"><TerminalIcon/>projects</h1>
+			<h1 className="font- text-3xl flex items-center gap-2">projects</h1>
 			
 			<Projects />
 		</div>
