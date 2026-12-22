@@ -1,0 +1,45 @@
+# Swayam Rajput - Portfolio & Projects
+
+> Personal portfolio of Swayam Rajput, AI Engineer Intern & Developer. Specializing in local-first AI tools, RAG architectures, Rust/Go/Python/TypeScript software, and Next.js web applications.
+
+## About
+- **Name**: Swayam Rajput
+- **Role**: AI Engineer Intern & Developer
+- **Focus**: Local-first AI applications, RAG systems, CLI/TUI tools, Full-stack web development
+- **GitHub**: https://github.com/swayam-rajput
+- **Cal.com**: https://cal.com/samrajput
+
+## Projects
+
+- [Monomind](https://github.com/swayam-rajput/monomind): Local-first knowledge base that imports ChatGPT exports and answers with cited RAG over your chat history. Stack: Next.js, TypeScript, Prisma, Neon PostgreSQL, LanceDB, Ollama.
+- [Elk](https://github.com/swayam-rajput): Local-first password manager with an AES-256-GCM encrypted vault, GitHub sync, import, export and a TUI. Stack: Python, Textual, Cryptography, Argon2id.
+- [Linkun](https://linkun.vercel.app): Social web app to save, organize and share links such as articles and videos in public or private groups. Stack: Next.js, Supabase, Prisma, PostgreSQL, TailwindCSS.
+- [RecallX](https://github.com/swayam-rajput/recallx): Local-first CLI that archives your X bookmarks and likes with search, LLM tagging, analytics and data export. Stack: TypeScript, Node.js, SQLite, FTS5, Ollama.
+- [Soko](https://github.com/swayam-rajput/soko): Agentic RAG file system built with LangGraph for semantic search, deduplication and question answering. Stack: Python, RAG, ChromaDB, LangGraph, Gemini API.
+- [Duffer](https://github.com/swayam-rajput/duffer): CLI tool that reads your Git diffs and writes clear, descriptive commit messages using local or cloud LLMs. Stack: Python, Ollama.
+- [Obsidian Brief](https://github.com/swayam-rajput/obsidian-brief): Terminal tool that scans an Obsidian vault, summarizes notes with local AI and manages tasks in a calm TUI. Stack: Go, Bubble Tea, Ollama.
+- [Notion Brief](https://github.com/swayam-rajput/notion-brief): TUI tool that pulls Notion page content, writes AI briefings and manages your daily tasks in one interface. Stack: Go, Ollama.
+- [Sloppy](https://github.com/swayam-rajput/sloppy): AI text detector that labels writing as human or AI-generated using a fine-tuned BERT model with LoRA. Stack: Python, Hugging Face, PEFT/LoRA, Ollama.
+- [Lura](https://github.com/swayam-rajput/lura): Local RAG engine built on FAISS and GGUF models, with ingestion for many document formats and sources. Stack: Python, RAG, FAISS.
+- [Pomodoro TUI](https://github.com/swayam-rajput/pomo-tui): Keyboard-driven Pomodoro timer in Rust with a custom TUI, automatic session changes and saved settings. Stack: Rust.
+- [WorkConnect](https://github.com/swayam-rajput/WorkConnect): Django platform connecting residents with local vendors and community management. Stack: Django, Python, Bootstrap.
+
+## Experience
+
+- **Anix AI** — AI Engineer Intern (July 2026 – Present)
+- **Technosoft Software Solutions** — Full Stack Web Developer Intern (Jan 2026 – Apr 2026)
+  - Developed full-stack web applications using React, Node.js, and MySQL.
+  - Implemented authentication, CRUD operations, API Integration and real-world software development workflows.
+- **Compilers Technologies** — Java Developer Intern (Jun 2023 – Jul 2023)
+  - Developed multi-window GUI application in Java using Swing and JDBC.
+
+## Education
+
+- **Bachelors in Artificial Intelligence and Data Science** (2024 – 2027)
+- **Diploma in Computer Engineering** (2022 – 2024)
+
+## Links & Resume
+
+- [GitHub Profile](https://github.com/swayam-rajput)
+- [Resume](https://drive.google.com/file/d/1YsbPDLg731XVDFanJSHo9nsl-jPWvF3m/view?usp=drive_link)
+- [Schedule a Call (Cal.com)](https://cal.com/samrajput)
