@@ -8,7 +8,7 @@ import TechStack from "./components/TechStack";
 import Experience from "./components/Experience";
 import { GithubStats } from "./components/GithubStats";
 import { Tree } from "./components/Tree";
-import { ArrowRight , TerminalIcon } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { LinkPreview } from "@/components/ui/link-preview";
 import { GlitchText } from "@/components/ui/glitch-text";
 const RESUME_URL = 'https://drive.google.com/file/d/1YsbPDLg731XVDFanJSHo9nsl-jPWvF3m/view?usp=drive_link';
