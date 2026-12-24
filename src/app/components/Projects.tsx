@@ -2,7 +2,7 @@ import data from "../data/projects.json";
 import { ProjectCard } from "./ProjectCard";
 import { useState } from "react";
 import { ProjectBar, ProjectPreview } from "./ProjectBar";
-import { Highlight } from "@/components/ui/highlight";
+import { Highlight, HighlightItem } from "@/components/ui/highlight";
 
 export interface Project {
     img_src: string;
@@ -82,29 +82,34 @@ export const Projects = ({ limit, compact = false }: Props) => {
                   <div className="flex mb-5 items-center justify-between">
 
 
-                      <nav aria-label="Filter projects" className="flex gap-5 text-sm">
-                          {Object.keys(FILTERS).map((key) => (
-
-                              <button
-                                  key={key}
-                                  type="button"
-                                  aria-pressed={filter === key}
-                                  onClick={() => setFilter(key)}
-                                  className={`flex gap-1 `}
+                    <nav aria-label="Filter projects" className="-ml-2 text-sm">
+                      <Highlight
+                        
+                        mode="parent"
+                        controlledItems
+                        containerClassName="flex flex-row gap-1"
+                      >
+                        {Object.keys(FILTERS).map((key) => (
+                          <HighlightItem key={key} activeClassName="bg-ring/10" data-cuelume-press="select">
+                            <button
+                              type="button"
+                              aria-pressed={filter === key}
+                              onClick={() => setFilter(key)}
+                              className="relative flex cursor-pointer px-2 py-0.5"
+                            >
+                              <span
+                                className={`lowercase transition hover:text-foreground ${
+                                  filter === key ? "text-muted-foreground " : "text-muted-foreground"
+                                }`}
                               >
-                              <p className={`lowercase underline-offset-4 transition hover:text-foreground  ${
-                                  filter === key ? "text-foreground underline" : "text-muted-foreground"
-                              }`}>{key}</p>
-
-                              {filter === key && (
-                                  <span className="text-sm">
-                                      ({filtered.length})
-                                  </span>
-                              )}
-                              </button>
-                          ))}
-
-                      </nav>
+                                {key}
+                              </span>
+                              {/*{filter === key && <span>({filtered.length})</span>}*/}
+                            </button>
+                          </HighlightItem>
+                        ))}
+                      </Highlight>
+                    </nav>
                   </div>
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {featured.map((project) => (
