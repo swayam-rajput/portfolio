@@ -1,0 +1,314 @@
+{
+  "collections": [
+    {
+      "id": "books",
+      "label": "Books",
+      "catalog": "openlibrary",
+      "format": "markdown",
+      "dir": "_books",
+      "body": "notes",
+      "subtitleField": "author",
+      "images": {
+        "dir": "assets/img/library/books"
+      },
+      "fields": [
+        {
+          "name": "title",
+          "from": "title"
+        },
+        {
+          "name": "author",
+          "from": "creator"
+        },
+        {
+          "name": "shelf",
+          "type": "select",
+          "options": [
+            "currently-reading",
+            "read"
+          ],
+          "default": "currently-reading"
+        },
+        {
+          "name": "started",
+          "type": "date",
+          "default": "today"
+        },
+        {
+          "name": "finished",
+          "type": "date"
+        },
+        {
+          "name": "rating",
+          "type": "rating",
+          "max": 5
+        },
+        {
+          "name": "pages",
+          "type": "number",
+          "from": "pages"
+        },
+        {
+          "name": "published",
+          "from": "year"
+        },
+        {
+          "name": "isbn",
+          "from": "isbn"
+        },
+        {
+          "name": "cover",
+          "type": "image",
+          "from": "image"
+        }
+      ]
+    },
+    {
+      "id": "films",
+      "label": "Films",
+      "catalog": "tmdb",
+      "format": "json",
+      "file": "_data/films.json",
+      "subtitleField": "year",
+      "images": {
+        "dir": "assets/img/library/films"
+      },
+      "fields": [
+        {
+          "name": "title",
+          "from": "title"
+        },
+        {
+          "name": "year",
+          "label": "released",
+          "from": "year"
+        },
+        {
+          "name": "watched",
+          "type": "date",
+          "default": "today"
+        },
+        {
+          "name": "rating",
+          "type": "rating",
+          "max": 5
+        },
+        {
+          "name": "poster",
+          "type": "image",
+          "from": "image"
+        },
+        {
+          "name": "tmdb_id",
+          "type": "hidden",
+          "from": "id"
+        }
+      ]
+    },
+    {
+      "id": "tv",
+      "label": "TV",
+      "catalog": "tmdb-tv",
+      "format": "json",
+      "file": "_data/tv.json",
+      "subtitleField": "status",
+      "images": {
+        "dir": "assets/img/library/tv"
+      },
+      "fields": [
+        {
+          "name": "title",
+          "from": "title"
+        },
+        {
+          "name": "year",
+          "label": "first aired",
+          "from": "year"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "options": [
+            "watching",
+            "finished"
+          ],
+          "default": "watching"
+        },
+        {
+          "name": "started",
+          "type": "date",
+          "default": "today"
+        },
+        {
+          "name": "finished",
+          "type": "date"
+        },
+        {
+          "name": "rating",
+          "type": "rating",
+          "max": 5
+        },
+        {
+          "name": "poster",
+          "type": "image",
+          "from": "image"
+        },
+        {
+          "name": "tmdb_id",
+          "type": "hidden",
+          "from": "id"
+        }
+      ]
+    },
+    {
+      "id": "albums",
+      "label": "Albums",
+      "catalog": "musicbrainz",
+      "format": "json",
+      "file": "_data/albums.json",
+      "subtitleField": "artist",
+      "images": {
+        "dir": "assets/img/library/albums"
+      },
+      "fields": [
+        {
+          "name": "title",
+          "from": "title"
+        },
+        {
+          "name": "artist",
+          "from": "creator"
+        },
+        {
+          "name": "year",
+          "label": "released",
+          "from": "year"
+        },
+        {
+          "name": "listened",
+          "type": "date",
+          "default": "today"
+        },
+        {
+          "name": "rating",
+          "type": "rating",
+          "max": 5
+        },
+        {
+          "name": "cover",
+          "type": "image",
+          "from": "image"
+        },
+        {
+          "name": "musicbrainz_id",
+          "type": "hidden",
+          "from": "id"
+        }
+      ]
+    },
+    {
+      "id": "podcasts",
+      "label": "Podcasts",
+      "catalog": "applepodcasts",
+      "format": "json",
+      "file": "_data/podcasts.json",
+      "subtitleField": "host",
+      "images": {
+        "dir": "assets/img/library/podcasts"
+      },
+      "fields": [
+        {
+          "name": "title",
+          "from": "title"
+        },
+        {
+          "name": "host",
+          "from": "creator"
+        },
+        {
+          "name": "started",
+          "label": "listening since",
+          "type": "date",
+          "default": "today"
+        },
+        {
+          "name": "rating",
+          "type": "rating",
+          "max": 5
+        },
+        {
+          "name": "cover",
+          "type": "image",
+          "from": "image"
+        },
+        {
+          "name": "apple_id",
+          "type": "hidden",
+          "from": "id"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "label": "Games",
+      "catalog": "igdb",
+      "format": "json",
+      "file": "_data/games.json",
+      "subtitleField": "status",
+      "images": {
+        "dir": "assets/img/library/games"
+      },
+      "fields": [
+        {
+          "name": "title",
+          "from": "title"
+        },
+        {
+          "name": "developer",
+          "from": "creator"
+        },
+        {
+          "name": "year",
+          "label": "released",
+          "from": "year"
+        },
+        {
+          "name": "description",
+          "type": "textarea"
+        },
+        {
+          "name": "status",
+          "type": "select",
+          "options": [
+            "playing",
+            "finished"
+          ],
+          "default": "playing"
+        },
+        {
+          "name": "started",
+          "type": "date",
+          "default": "today"
+        },
+        {
+          "name": "finished",
+          "type": "date"
+        },
+        {
+          "name": "rating",
+          "type": "rating",
+          "max": 5
+        },
+        {
+          "name": "cover",
+          "type": "image",
+          "from": "image"
+        },
+        {
+          "name": "milestones",
+          "type": "checklist"
+        }
+      ]
+    }
+  ]
+}

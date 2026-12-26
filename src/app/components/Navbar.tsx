@@ -50,6 +50,7 @@ export const Navbar = () => {
                             {[
                                 { href: "/", label: "home" },
                                 { href: "/projects", label: "projects" },
+                                { href: "/library", label: "library" },
                                 { href: "/contact", label: "contact" },
                             ].map(({ href, label }) => {
                                 const active = isActive(href);

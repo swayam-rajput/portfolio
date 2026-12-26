@@ -1,0 +1,380 @@
+[
+  {
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "series": null,
+    "average_rating": 3.94,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781590302255-L.jpg?default=false"
+  },
+  {
+    "title": "A Book of Five Rings: The Classic Guide to Strategy",
+    "author": "Miyamoto Musashi",
+    "series": null,
+    "average_rating": 3.93,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9781590302484-L.jpg?default=false"
+  },
+  {
+    "title": "Trainspotting",
+    "author": "Irvine Welsh",
+    "series": null,
+    "average_rating": 4.12,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780393314809-L.jpg?default=false"
+  },
+  {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "series": null,
+    "average_rating": 3.84,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780140449150-L.jpg?default=false"
+  },
+  {
+    "title": "Fight Club",
+    "author": "Chuck Palahniuk",
+    "series": null,
+    "average_rating": 4.18,
+    "my_rating": null,
+    "shelf": "currently-reading",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780393327342-L.jpg?default=false"
+  },
+  {
+    "title": "Blood Meridian, or, the Evening Redness in the West",
+    "author": "Cormac McCarthy",
+    "series": null,
+    "average_rating": 4.14,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780679728757-L.jpg?default=false"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "series": null,
+    "average_rating": 3.8,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg?default=false"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "series": null,
+    "average_rating": 4.21,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg?default=false"
+  },
+  {
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "series": null,
+    "average_rating": 4.05,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780241252086-L.jpg?default=false"
+  },
+  {
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "series": null,
+    "average_rating": 3.98,
+    "my_rating": null,
+    "shelf": "currently-reading",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780375704024-L.jpg?default=false"
+  },
+  {
+    "title": "Do Androids Dream of Electric Sheep?",
+    "author": "Philip K. Dick",
+    "series": null,
+    "average_rating": 4.09,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780345404473-L.jpg?default=false"
+  },
+  {
+    "title": "God Emperor of Dune",
+    "author": "Frank Herbert",
+    "series": {
+      "name": "Dune",
+      "number": 4
+    },
+    "average_rating": 3.88,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780441294671-L.jpg?default=false"
+  },
+  {
+    "title": "Children of Dune",
+    "author": "Frank Herbert",
+    "series": {
+      "name": "Dune",
+      "number": 3
+    },
+    "average_rating": 3.95,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780441104024-L.jpg?default=false"
+  },
+  {
+    "title": "Dune Messiah",
+    "author": "Frank Herbert",
+    "series": {
+      "name": "Dune",
+      "number": 2
+    },
+    "average_rating": 3.9,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780441172696-L.jpg?default=false"
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "series": {
+      "name": "Dune",
+      "number": 1
+    },
+    "average_rating": 4.29,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-25",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780441172719-L.jpg?default=false"
+  },
+  {
+    "title": "Fools Die",
+    "author": "Mario Puzo",
+    "series": null,
+    "average_rating": 3.76,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780451160195-L.jpg?default=false"
+  },
+  {
+    "title": "The Family",
+    "author": "Mario Puzo",
+    "series": null,
+    "average_rating": 3.87,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": null
+  },
+  {
+    "title": "Omerta",
+    "author": "Mario Puzo",
+    "series": {
+      "name": "The Godfather",
+      "number": null
+    },
+    "average_rating": 3.78,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780345432407-L.jpg?default=false"
+  },
+  {
+    "title": "The Last Don",
+    "author": "Mario Puzo",
+    "series": null,
+    "average_rating": 3.9,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780345412218-L.jpg?default=false"
+  },
+  {
+    "title": "The Sicilian",
+    "author": "Mario Puzo",
+    "series": {
+      "name": "The Godfather",
+      "number": 2
+    },
+    "average_rating": 4.04,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780345441706-L.jpg?default=false"
+  },
+  {
+    "title": "The Godfather",
+    "author": "Mario Puzo",
+    "series": {
+      "name": "The Godfather",
+      "number": 1
+    },
+    "average_rating": 4.4,
+    "my_rating": 5,
+    "shelf": "currently-reading",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780451205766-L.jpg?default=false"
+  },
+  {
+    "title": "Artemis",
+    "author": "Andy Weir",
+    "series": null,
+    "average_rating": 3.67,
+    "my_rating": null,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780553448122-L.jpg?default=false"
+  },
+  {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "series": null,
+    "average_rating": 4.42,
+    "my_rating": 5,
+    "shelf": "read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780553418026-L.jpg?default=false"
+  },
+  {
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "series": null,
+    "average_rating": 4.51,
+    "my_rating": 5,
+    "shelf": "currently-reading",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780593135204-L.jpg?default=false"
+  },
+  {
+    "title": "Normal People",
+    "author": "Sally Rooney",
+    "series": null,
+    "average_rating": 3.81,
+    "my_rating": 5,
+    "shelf": "currently-reading",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://brockbenton.com/assets/img/library/books/41086877.jpg"
+  },
+  {
+    "title": "The Talented Mr. Ripley",
+    "author": "Patricia Highsmith",
+    "series": {
+      "name": "Ripley",
+      "number": 1
+    },
+    "average_rating": 3.96,
+    "my_rating": 5,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780393332148-L.jpg?default=false"
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "series": null,
+    "average_rating": 3.92,
+    "my_rating": 5,
+    "shelf": "to-read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg?default=false"
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "series": {
+      "name": "Harry Potter",
+      "number": 1
+    },
+    "average_rating": 4.47,
+    "my_rating": 5,
+    "shelf": "read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780747532699-L.jpg?default=false"
+  },
+  {
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "series": {
+      "name": "Sherlock Holmes",
+      "number": 1
+    },
+    "average_rating": 4.12,
+    "my_rating": 4,
+    "shelf": "read",
+    "review": null,
+    "date_read": null,
+    "date_added": "2026-12-24",
+    "cover_image_url": "https://covers.openlibrary.org/b/isbn/9780140439083-L.jpg?default=false"
+  }
+]

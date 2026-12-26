@@ -1,0 +1,1180 @@
+[
+  {
+    "title": "It",
+    "year": "2017",
+    "rating": 4
+  },
+  {
+    "title": "It Chapter Two",
+    "year": "2019",
+    "rating": 3
+  },
+  {
+    "title": "Stay",
+    "year": "2005",
+    "rating": 4
+  },
+  {
+    "title": "Sherlock: The Hounds of Baskerville",
+    "year": "2012",
+    "rating": 4
+  },
+  {
+    "title": "Ripley",
+    "year": "2024",
+    "rating": 5
+  },
+  {
+    "title": "Valkyrie",
+    "year": "2008",
+    "rating": 4
+  },
+  {
+    "title": "American Made",
+    "year": "2017",
+    "rating": 4
+  },
+  {
+    "title": "A Few Good Men",
+    "year": "1992",
+    "rating": 3
+  },
+  {
+    "title": "Mission: Impossible II",
+    "year": "2000",
+    "rating": 3
+  },
+  {
+    "title": "Collateral",
+    "year": "2004",
+    "rating": 4
+  },
+  {
+    "title": "Mission: Impossible – Dead Reckoning",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "Edge of Tomorrow",
+    "year": "2014",
+    "rating": 5
+  },
+  {
+    "title": "Mission: Impossible – Fallout",
+    "year": "2018",
+    "rating": 5
+  },
+  {
+    "title": "The Many Saints of Newark",
+    "year": "2021",
+    "rating": 4
+  },
+  {
+    "title": "Knight and Day",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "Casino Royale",
+    "year": "2006",
+    "rating": 3
+  },
+  {
+    "title": "The Imitation Game",
+    "year": "2014",
+    "rating": 4
+  },
+  {
+    "title": "Quantum of Solace",
+    "year": "2008",
+    "rating": 4
+  },
+  {
+    "title": "No Time to Die",
+    "year": "2021",
+    "rating": 4
+  },
+  {
+    "title": "Watching the Detectives",
+    "year": "2007",
+    "rating": 4
+  },
+  {
+    "title": "28 Days Later",
+    "year": "2002",
+    "rating": 4
+  },
+  {
+    "title": "Alien³",
+    "year": "1992",
+    "rating": 4
+  },
+  {
+    "title": "In Time",
+    "year": "2011",
+    "rating": 4
+  },
+  {
+    "title": "Cape Fear",
+    "year": "1991",
+    "rating": 3
+  },
+  {
+    "title": "Catch Me If You Can",
+    "year": "2002",
+    "rating": 4
+  },
+  {
+    "title": "Training Day",
+    "year": "2001",
+    "rating": 3
+  },
+  {
+    "title": "Ocean's Twelve",
+    "year": "2004",
+    "rating": 4
+  },
+  {
+    "title": "Ocean's Eleven",
+    "year": "2001",
+    "rating": 5
+  },
+  {
+    "title": "Home Alone 2: Lost in New York",
+    "year": "1992",
+    "rating": 5
+  },
+  {
+    "title": "Split",
+    "year": "2016",
+    "rating": 4
+  },
+  {
+    "title": "Dune: Part Two",
+    "year": "2024",
+    "rating": 5
+  },
+  {
+    "title": "12 Years a Slave",
+    "year": "2013",
+    "rating": 5
+  },
+  {
+    "title": "Green Book",
+    "year": "2018",
+    "rating": 5
+  },
+  {
+    "title": "Sound of Metal",
+    "year": "2019",
+    "rating": 3
+  },
+  {
+    "title": "Lars and the Real Girl",
+    "year": "2007",
+    "rating": 4
+  },
+  {
+    "title": "Mr. Bean's Holiday",
+    "year": "2007",
+    "rating": 5
+  },
+  {
+    "title": "Half Nelson",
+    "year": "2006",
+    "rating": 4
+  },
+  {
+    "title": "Jojo Rabbit",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Submarine",
+    "year": "2010",
+    "rating": 4
+  },
+  {
+    "title": "The Batman",
+    "year": "2022",
+    "rating": 5
+  },
+  {
+    "title": "Dead Poets Society",
+    "year": "1989",
+    "rating": 4
+  },
+  {
+    "title": "The Lighthouse",
+    "year": "2019",
+    "rating": 4
+  },
+  {
+    "title": "Apocalypse Now",
+    "year": "1979",
+    "rating": 3
+  },
+  {
+    "title": "Donnie Darko",
+    "year": "2001",
+    "rating": 3
+  },
+  {
+    "title": "Hotel Mumbai",
+    "year": "2018",
+    "rating": 4
+  },
+  {
+    "title": "Heaven Knows What",
+    "year": "2014",
+    "rating": 4
+  },
+  {
+    "title": "Charlie Countryman",
+    "year": "2013",
+    "rating": 3
+  },
+  {
+    "title": "Vice",
+    "year": "2018",
+    "rating": 3
+  },
+  {
+    "title": "Scott Pilgrim vs. the World",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "Nobody",
+    "year": "2021",
+    "rating": 5
+  },
+  {
+    "title": "Hot Fuzz",
+    "year": "2007",
+    "rating": 4
+  },
+  {
+    "title": "The Delinquent Season",
+    "year": "2018",
+    "rating": 4
+  },
+  {
+    "title": "Venom: Let There Be Carnage",
+    "year": "2021",
+    "rating": 3
+  },
+  {
+    "title": "The Place Beyond the Pines",
+    "year": "2012",
+    "rating": 4
+  },
+  {
+    "title": "Magnolia",
+    "year": "1999",
+    "rating": 4
+  },
+  {
+    "title": "Billionaire Boys Club",
+    "year": "2018",
+    "rating": 4
+  },
+  {
+    "title": "The Courier",
+    "year": "2020",
+    "rating": 4
+  },
+  {
+    "title": "Mean Machine",
+    "year": "2001",
+    "rating": 4
+  },
+  {
+    "title": "Guy Ritchie's The Covenant",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "Don Jon",
+    "year": "2013",
+    "rating": 4
+  },
+  {
+    "title": "The Walk",
+    "year": "2015",
+    "rating": 4
+  },
+  {
+    "title": "John Wick",
+    "year": "2014",
+    "rating": 5
+  },
+  {
+    "title": "American Psycho",
+    "year": "2000",
+    "rating": 4
+  },
+  {
+    "title": "Burnt",
+    "year": "2015",
+    "rating": 4
+  },
+  {
+    "title": "Nightcrawler",
+    "year": "2014",
+    "rating": 5
+  },
+  {
+    "title": "Glass Onion",
+    "year": "2022",
+    "rating": 4
+  },
+  {
+    "title": "Midsommar",
+    "year": "2019",
+    "rating": 4
+  },
+  {
+    "title": "American Beauty",
+    "year": "1999",
+    "rating": 5
+  },
+  {
+    "title": "The Holdovers",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "The Devil All the Time",
+    "year": "2020",
+    "rating": 4
+  },
+  {
+    "title": "Burn After Reading",
+    "year": "2008",
+    "rating": 5
+  },
+  {
+    "title": "The Assassination of Jesse James by the Coward Robert Ford",
+    "year": "2007",
+    "rating": 4
+  },
+  {
+    "title": "Mission: Impossible III",
+    "year": "2006",
+    "rating": 4
+  },
+  {
+    "title": "Call Me by Your Name",
+    "year": "2017",
+    "rating": 4
+  },
+  {
+    "title": "The Lobster",
+    "year": "2015",
+    "rating": 4
+  },
+  {
+    "title": "Lost in Translation",
+    "year": "2003",
+    "rating": 3
+  },
+  {
+    "title": "The Machinist",
+    "year": "2004",
+    "rating": 3
+  },
+  {
+    "title": "The Pianist",
+    "year": "2002",
+    "rating": 5
+  },
+  {
+    "title": "Her",
+    "year": "2013",
+    "rating": 4
+  },
+  {
+    "title": "Little Miss Sunshine",
+    "year": "2006",
+    "rating": 4
+  },
+  {
+    "title": "Detachment",
+    "year": "2011",
+    "rating": 4
+  },
+  {
+    "title": "The Hummingbird Project",
+    "year": "2018",
+    "rating": 5
+  },
+  {
+    "title": "The Martian",
+    "year": "2015",
+    "rating": 5
+  },
+  {
+    "title": "Gladiator",
+    "year": "2000",
+    "rating": 5
+  },
+  {
+    "title": "Hannibal",
+    "year": "2001",
+    "rating": 3
+  },
+  {
+    "title": "A Hidden Life",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "The Girl with the Dragon Tattoo",
+    "year": "2011",
+    "rating": 5
+  },
+  {
+    "title": "Me and Earl and the Dying Girl",
+    "year": "2015",
+    "rating": 4
+  },
+  {
+    "title": "Bringing Out the Dead",
+    "year": "1999",
+    "rating": 4
+  },
+  {
+    "title": "Vanilla Sky",
+    "year": "2001",
+    "rating": 4
+  },
+  {
+    "title": "The Worst Person in the World",
+    "year": "2021",
+    "rating": 4
+  },
+  {
+    "title": "Raw",
+    "year": "2016",
+    "rating": 5
+  },
+  {
+    "title": "Black Mirror: Smithereens",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Black Mirror: Shut Up and Dance",
+    "year": "2016",
+    "rating": 5
+  },
+  {
+    "title": "Sherlock: The Abominable Bride",
+    "year": "2016"
+  },
+  {
+    "title": "Sherlock: The Reichenbach Fall",
+    "year": "2012",
+    "rating": 5
+  },
+  {
+    "title": "Sherlock: The Great Game",
+    "year": "2010"
+  },
+  {
+    "title": "Chernobyl",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Spectre",
+    "year": "2015",
+    "rating": 5
+  },
+  {
+    "title": "1917",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "The Big Lebowski",
+    "year": "1998",
+    "rating": 4
+  },
+  {
+    "title": "Finding Nemo",
+    "year": "2003",
+    "rating": 5
+  },
+  {
+    "title": "Ice Age",
+    "year": "2002",
+    "rating": 5
+  },
+  {
+    "title": "Kingdom of Heaven",
+    "year": "2005",
+    "rating": 5
+  },
+  {
+    "title": "Joker",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "The Expendables 2",
+    "year": "2012",
+    "rating": 5
+  },
+  {
+    "title": "Rocky IV",
+    "year": "1985",
+    "rating": 5
+  },
+  {
+    "title": "First Blood",
+    "year": "1982",
+    "rating": 5
+  },
+  {
+    "title": "Raging Bull",
+    "year": "1980",
+    "rating": 4
+  },
+  {
+    "title": "Limitless",
+    "year": "2011",
+    "rating": 5
+  },
+  {
+    "title": "Sicario",
+    "year": "2015",
+    "rating": 4
+  },
+  {
+    "title": "Blood Diamond",
+    "year": "2006",
+    "rating": 5
+  },
+  {
+    "title": "Lord of War",
+    "year": "2005",
+    "rating": 5
+  },
+  {
+    "title": "Rocky",
+    "year": "1976",
+    "rating": 5
+  },
+  {
+    "title": "Alien",
+    "year": "1979",
+    "rating": 5
+  },
+  {
+    "title": "The Thing",
+    "year": "1982",
+    "rating": 4
+  },
+  {
+    "title": "(500) Days of Summer",
+    "year": "2009",
+    "rating": 5
+  },
+  {
+    "title": "Shame",
+    "year": "2011",
+    "rating": 4
+  },
+  {
+    "title": "House of Gucci",
+    "year": "2021",
+    "rating": 4
+  },
+  {
+    "title": "Insomnia",
+    "year": "2002",
+    "rating": 5
+  },
+  {
+    "title": "Layer Cake",
+    "year": "2004",
+    "rating": 4
+  },
+  {
+    "title": "T2 Trainspotting",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "Se7en",
+    "year": "1995",
+    "rating": 5
+  },
+  {
+    "title": "The Curious Case of Benjamin Button",
+    "year": "2008",
+    "rating": 5
+  },
+  {
+    "title": "Zodiac",
+    "year": "2007",
+    "rating": 5
+  },
+  {
+    "title": "The Killer",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "The Drop",
+    "year": "2014",
+    "rating": 4
+  },
+  {
+    "title": "Legend",
+    "year": "2015",
+    "rating": 4
+  },
+  {
+    "title": "Venom",
+    "year": "2018",
+    "rating": 5
+  },
+  {
+    "title": "Behind Enemy Lines",
+    "year": "2001",
+    "rating": 5
+  },
+  {
+    "title": "Top Gun: Maverick",
+    "year": "2022",
+    "rating": 5
+  },
+  {
+    "title": "Oblivion",
+    "year": "2013",
+    "rating": 5
+  },
+  {
+    "title": "The Gentlemen",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Now You See Me 2",
+    "year": "2016",
+    "rating": 4
+  },
+  {
+    "title": "Now You See Me",
+    "year": "2013",
+    "rating": 5
+  },
+  {
+    "title": "Zombieland",
+    "year": "2009",
+    "rating": 4
+  },
+  {
+    "title": "Monsters, Inc.",
+    "year": "2001",
+    "rating": 5
+  },
+  {
+    "title": "Fargo",
+    "year": "1996",
+    "rating": 5
+  },
+  {
+    "title": "Django Unchained",
+    "year": "2012",
+    "rating": 5
+  },
+  {
+    "title": "Inglourious Basterds",
+    "year": "2009",
+    "rating": 5
+  },
+  {
+    "title": "The Banshees of Inisherin",
+    "year": "2022",
+    "rating": 4
+  },
+  {
+    "title": "The Revenant",
+    "year": "2015",
+    "rating": 5
+  },
+  {
+    "title": "The Terminal",
+    "year": "2004",
+    "rating": 4
+  },
+  {
+    "title": "Rain Man",
+    "year": "1988",
+    "rating": 5
+  },
+  {
+    "title": "Mission: Impossible – Ghost Protocol",
+    "year": "2011",
+    "rating": 5
+  },
+  {
+    "title": "Mission: Impossible – Rogue Nation",
+    "year": "2015",
+    "rating": 5
+  },
+  {
+    "title": "The Hunt",
+    "year": "2012",
+    "rating": 5
+  },
+  {
+    "title": "Memories of Murder",
+    "year": "2003",
+    "rating": 5
+  },
+  {
+    "title": "Chungking Express",
+    "year": "1994",
+    "rating": 5
+  },
+  {
+    "title": "Manchester by the Sea",
+    "year": "2016",
+    "rating": 5
+  },
+  {
+    "title": "Parasite",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Home Alone",
+    "year": "1990",
+    "rating": 5
+  },
+  {
+    "title": "Eyes Wide Shut",
+    "year": "1999",
+    "rating": 5
+  },
+  {
+    "title": "Ratatouille",
+    "year": "2007",
+    "rating": 5
+  },
+  {
+    "title": "Cast Away",
+    "year": "2000",
+    "rating": 5
+  },
+  {
+    "title": "The Shining",
+    "year": "1980",
+    "rating": 5
+  },
+  {
+    "title": "La Haine",
+    "year": "1995",
+    "rating": 5
+  },
+  {
+    "title": "Up",
+    "year": "2009",
+    "rating": 5
+  },
+  {
+    "title": "The Matrix",
+    "year": "1999",
+    "rating": 5
+  },
+  {
+    "title": "The Godfather",
+    "year": "1972",
+    "rating": 5
+  },
+  {
+    "title": "Toy Story",
+    "year": "1995",
+    "rating": 5
+  },
+  {
+    "title": "There Will Be Blood",
+    "year": "2007",
+    "rating": 5
+  },
+  {
+    "title": "Schindler's List",
+    "year": "1993",
+    "rating": 5
+  },
+  {
+    "title": "Arrival",
+    "year": "2016",
+    "rating": 4
+  },
+  {
+    "title": "The Departed",
+    "year": "2006",
+    "rating": 5
+  },
+  {
+    "title": "Birdman or (The Unexpected Virtue of Ignorance)",
+    "year": "2014",
+    "rating": 4
+  },
+  {
+    "title": "American History X",
+    "year": "1998",
+    "rating": 5
+  },
+  {
+    "title": "Donnie Brasco",
+    "year": "1997",
+    "rating": 5
+  },
+  {
+    "title": "Contagion",
+    "year": "2011",
+    "rating": 5
+  },
+  {
+    "title": "El Camino: A Breaking Bad Movie",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Baby Driver",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "Everything Everywhere All at Once",
+    "year": "2022",
+    "rating": 4
+  },
+  {
+    "title": "Air",
+    "year": "2023",
+    "rating": 4
+  },
+  {
+    "title": "Pulp Fiction",
+    "year": "1994",
+    "rating": 5
+  },
+  {
+    "title": "Requiem for a Dream",
+    "year": "2000",
+    "rating": 5
+  },
+  {
+    "title": "Filth",
+    "year": "2013",
+    "rating": 4
+  },
+  {
+    "title": "Tetris",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "Skyfall",
+    "year": "2012",
+    "rating": 5
+  },
+  {
+    "title": "In Bruges",
+    "year": "2008",
+    "rating": 5
+  },
+  {
+    "title": "Knives Out",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "War Dogs",
+    "year": "2016",
+    "rating": 5
+  },
+  {
+    "title": "The Hangover",
+    "year": "2009",
+    "rating": 5
+  },
+  {
+    "title": "Due Date",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "What's Eating Gilbert Grape",
+    "year": "1993",
+    "rating": 5
+  },
+  {
+    "title": "Tenet",
+    "year": "2020",
+    "rating": 5
+  },
+  {
+    "title": "The Dark Knight",
+    "year": "2008",
+    "rating": 5
+  },
+  {
+    "title": "The Dark Knight Rises",
+    "year": "2012",
+    "rating": 5
+  },
+  {
+    "title": "The Prestige",
+    "year": "2006",
+    "rating": 4
+  },
+  {
+    "title": "Following",
+    "year": "1998",
+    "rating": 4
+  },
+  {
+    "title": "Batman Begins",
+    "year": "2005",
+    "rating": 5
+  },
+  {
+    "title": "Dunkirk",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "Interstellar",
+    "year": "2014",
+    "rating": 5
+  },
+  {
+    "title": "Inception",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "Incendies",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "GoodFellas",
+    "year": "1990",
+    "rating": 5
+  },
+  {
+    "title": "Shutter Island",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "Trainspotting",
+    "year": "1996",
+    "rating": 5
+  },
+  {
+    "title": "Dune",
+    "year": "2021",
+    "rating": 5
+  },
+  {
+    "title": "Lady Bird",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "Another Round",
+    "year": "2020",
+    "rating": 5
+  },
+  {
+    "title": "Normal People",
+    "year": "2020",
+    "rating": 5
+  },
+  {
+    "title": "Blue Valentine",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "The Nice Guys",
+    "year": "2016",
+    "rating": 5
+  },
+  {
+    "title": "Drive",
+    "year": "2011",
+    "rating": 5
+  },
+  {
+    "title": "The Good, the Bad and the Ugly",
+    "year": "1966",
+    "rating": 5
+  },
+  {
+    "title": "Lock, Stock and Two Smoking Barrels",
+    "year": "1998",
+    "rating": 5
+  },
+  {
+    "title": "Oppenheimer",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "Reservoir Dogs",
+    "year": "1992",
+    "rating": 5
+  },
+  {
+    "title": "BEEF",
+    "year": "2023",
+    "rating": 4
+  },
+  {
+    "title": "127 Hours",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "Pusher III",
+    "year": "2005",
+    "rating": 4
+  },
+  {
+    "title": "Pusher II",
+    "year": "2004",
+    "rating": 4
+  },
+  {
+    "title": "Pusher",
+    "year": "1996",
+    "rating": 5
+  },
+  {
+    "title": "Steve Jobs",
+    "year": "2015",
+    "rating": 5
+  },
+  {
+    "title": "Logan Lucky",
+    "year": "2017",
+    "rating": 4
+  },
+  {
+    "title": "Fresh",
+    "year": "2022",
+    "rating": 4
+  },
+  {
+    "title": "All Quiet on the Western Front",
+    "year": "2022",
+    "rating": 5
+  },
+  {
+    "title": "BlackBerry",
+    "year": "2023",
+    "rating": 5
+  },
+  {
+    "title": "Blade Runner 2049",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "The Social Network",
+    "year": "2010",
+    "rating": 5
+  },
+  {
+    "title": "Gone Girl",
+    "year": "2014",
+    "rating": 5
+  },
+  {
+    "title": "Taxi Driver",
+    "year": "1976",
+    "rating": 5
+  },
+  {
+    "title": "The Irishman",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "year": "2013",
+    "rating": 5
+  },
+  {
+    "title": "Once Upon a Time... in Hollywood",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "Napoleon",
+    "year": "2023",
+    "rating": 4
+  },
+  {
+    "title": "Uncut Gems",
+    "year": "2019",
+    "rating": 5
+  },
+  {
+    "title": "The Captain",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "Good Time",
+    "year": "2017",
+    "rating": 5
+  },
+  {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": "2004",
+    "rating": 5
+  },
+  {
+    "title": "Whiplash",
+    "year": "2014",
+    "rating": 5
+  },
+  {
+    "title": "Fight Club",
+    "year": "1999",
+    "rating": 5
+  },
+  {
+    "title": "Snatch",
+    "year": "2000",
+    "rating": 5
+  },
+  {
+    "title": "Past Lives",
+    "year": "2023",
+    "rating": 3
+  },
+  {
+    "title": "BlacKkKlansman",
+    "year": "2018",
+    "rating": 4
+  },
+  {
+    "title": "Prisoners",
+    "year": "2013",
+    "rating": 5
+  }
+]
