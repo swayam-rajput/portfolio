@@ -3,7 +3,7 @@ import type { Movie } from '@/lib/film-posters'
 export function FilmItem({ movie }: { movie: Movie }) {
     return (
         <li className="flex w-[100px] flex-col">
-            <div className="aspect-[2/3] w-full overflow-hidden rounded-[3px] bg-muted shadow-md transition-transform hover:-translate-y-1 motion-reduce:transition-none">
+            <div className="aspect-[2/3] w-full overflow-hidden rounded-[3px] bg-muted shadow-md transition-transform motion-reduce:transition-none">
                 {movie.cover ? (
                     <img
                         src={movie.cover}
