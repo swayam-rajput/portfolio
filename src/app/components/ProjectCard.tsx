@@ -20,17 +20,17 @@ export function ProjectCard({
 }: ProjectCardProps) {
     console.log(img_src);
     return (
-        <div className="flex flex-col p-8 rounded-sm justify-between shadow hover:shadow-md border transition ">
+        <div className="flex flex-col p-6 rounded-sm justify-between shadow hover:shadow-md border transition ">
             <div className="flex flex-col gap-2">
                 <div className="img">
-                    <img src={img_src}  alt={title} width={600} loading="lazy" className="flex rounded-md md:h-44  w-full object-cover "/>
+                    <img src={img_src}  alt={title} width={500} loading="lazy" className="flex rounded-md md:h-40   w-full object-cover "/>
                 </div>
-                    <div className="title  font-medium text-lg mt-2 ">{title}</div>
+                    <div className="title  font-medium text-lg mt-1 ">{title}</div>
 
-                <div className="descript text-sm text-gray-500 mb-6">{description}</div>
+                <div className="descript text-sm text-gray-500 mb-3">{description}</div>
 
             </div>
-            <div className=" flex font-mono flex-col items-start justify-between gap-4">
+            <div className=" flex font-mono flex-col items-start justify-between gap-3">
 
                 <div className="gap-1.5 flex-wrap text-xs flex ">
                     {tech_stack.map((tag,index)=>(
