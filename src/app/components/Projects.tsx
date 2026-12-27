@@ -59,7 +59,7 @@ export const Projects = ({ limit, compact = false }: Props) => {
         }
 
         return (
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-0 sm:grid-cols-2">
                 {visibleProjects.map((project) => (
                     <ProjectCard key={project.title} {...project} />
                 ))}
@@ -75,70 +75,59 @@ export const Projects = ({ limit, compact = false }: Props) => {
     const rest = filtered.slice(FEATURED_COUNT);
 
     return (
-        <div className="flex flex-col gap-12">
-
-            {featured.length > 0 && (
-                <section>
-                  <div className="flex mb-5 items-center justify-between">
-
-
-                    <nav aria-label="Filter projects" className="-ml-2 text-sm">
-                      <Highlight
-                        
-                        mode="parent"
-                        controlledItems
-                        containerClassName="flex flex-row gap-1"
-                      >
-                        {Object.keys(FILTERS).map((key) => (
-                          <HighlightItem key={key} activeClassName="bg-ring/10" data-cuelume-press="select">
-                            <button
-                              type="button"
-                              aria-pressed={filter === key}
-                              onClick={() => setFilter(key)}
-                              className="relative flex cursor-pointer px-2 py-0.5"
-                            >
-                              <span
-                                className={`lowercase transition hover:text-foreground ${
-                                  filter === key ? "text-muted-foreground " : "text-muted-foreground"
-                                }`}
-                              >
-                                {key}
-                              </span>
-                              {/*{filter === key && <span>({filtered.length})</span>}*/}
-                            </button>
-                          </HighlightItem>
-                        ))}
+          <div className="flex flex-col gap-5">
+              <header className="flex flex-wrap items-center justify-between gap-3">
+                  <h1 className="font- text-3xl flex items-center gap-2">projects</h1>
+			
+                  <nav aria-label="Filter projects" className="text-sm">
+                      <Highlight mode="parent" controlledItems containerClassName="flex flex-row gap-1">
+                          {Object.keys(FILTERS).map((key) => (
+                              <HighlightItem key={key} activeClassName="bg-ring/10" data-cuelume-press="select">
+                                  <button
+                                      type="button"
+                                      aria-pressed={filter === key}
+                                      onClick={() => setFilter(key)}
+                                      className="relative flex cursor-pointer px-2 py-0.5"
+                                  >
+                                      <span
+                                          className={`lowercase transition hover:text-foreground ${
+                                              filter === key ? "text-foreground" : "text-muted-foreground"
+                                          }`}
+                                      >
+                                          {key}
+                                      </span>
+                                  </button>
+                              </HighlightItem>
+                          ))}
                       </Highlight>
-                    </nav>
+                  </nav>
+              </header>
+      
+              {featured.length > 0 && (
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                      {featured.map((project) => (
+                          <ProjectCard key={project.title} {...project} />
+                      ))}
                   </div>
-                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                        {featured.map((project) => (
-                            <ProjectCard key={project.title} {...project} />
-                        ))}
-                    </div>
-                </section>
-            )}
-
-            {rest.length > 0 && (
-                <section>
-                    <h2 className="mb-3 font-mono text-xs uppercase tracking-wide text-muted-foreground">
-                        more
-                    </h2>
-
-                    <ul className="">
-                        {rest.map((project) => (
-                          <ProjectBar
-                                key={project.title}
-                                {...project}
-                            />
-                        ))}
-                    </ul>
-                </section>
-            )}
-
-            {filtered.length === 0 && (
-                <p className="text-sm text-muted-foreground">Nothing matches that filter.</p>
-            )}
-        </div>
+              )}
+      
+              {rest.length > 0 && (
+                  <section>
+                      <h2 className="mb-3 font-mono text-xs uppercase tracking-wide text-muted-foreground">
+                          more
+                      </h2>
+                      <ul>
+                          {rest.map((project) => (
+                              <ProjectBar key={project.title} {...project} />
+                          ))}
+                      </ul>
+                  </section>
+              )}
+      
+              {filtered.length === 0 && (
+                  <p className="text-sm text-muted-foreground">Nothing matches that filter.</p>
+              )}
+          </div>
+      
     );
 };

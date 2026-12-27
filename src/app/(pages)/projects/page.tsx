@@ -5,7 +5,6 @@ import {Projects} from "@/app/components/Projects";
 const page = () => {
     return (
 		<div className="mt-8 px-2 flex flex-col gap-8 pb-16 ">
-			<h1 className="font- text-3xl flex items-center gap-2">projects</h1>
 			
 			<Projects />
 		</div>
