@@ -20,10 +20,10 @@ export function ProjectCard({
 }: ProjectCardProps) {
     console.log(img_src);
     return (
-        <div className="flex flex-col p-6 rounded-sm justify-between shadow hover:shadow-md border transition ">
+        <div className="flex flex-col my-8 px-6 rounded-sm justify-between transition ">
             <div className="flex flex-col gap-2">
                 <div className="img">
-                    <img src={img_src}  alt={title} width={500} loading="lazy" className="flex rounded-md md:h-40   w-full object-cover "/>
+                    <img src={img_src}  alt={title} width={600} loading="lazy" className="flex rounded-md md:h-44   w-full object-cover "/>
                 </div>
                     <div className="title  font-medium text-lg mt-1 ">{title}</div>
 
