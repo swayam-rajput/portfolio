@@ -50,7 +50,7 @@ const page = () => {
                     </div>
                 </div>
                 <div className="mt-1.5 flex justify-start ">
-                    <Button data-cuelume-press='whisper' disabled={isdisabled}  className=" group transition active:opacity-80 " variant={"default"} type="submit" >
+                    <Button data-cuelume-press='whisper' disabled={isdisabled}  className=" group transition active:opacity-80 shadow-md hover:shadow  overflow-hidden " variant={"outline"} type="submit" >
                         <div className="flex items-center">
                 <div className="flex flex-col overflow-hidden h-5">
 

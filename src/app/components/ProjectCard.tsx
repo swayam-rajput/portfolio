@@ -34,7 +34,7 @@ export function ProjectCard({
 
                 <div className="gap-1.5 flex-wrap text-xs flex ">
                     {tech_stack.map((tag,index)=>(
-                        <div key={index} className="dark:bg-zinc-700 duration-150 bg-zinc-300/70 px-2 py-1 shadow opacity-80 hover:opacity-100  text-xs scale-95 rounded-[2px] cursor-default">{tag}</div>
+                        <div key={index} className="dark:bg-zinc-700 border duration-150 bg-zinc-300/70 px-2 py-1 shadow opacity-80 hover:opacity-100  text-xs scale-95 rounded-sm cursor-default">{tag}</div>
                     ))}
                 </div>
                 <div data-cuelume-press='release' className="link">
@@ -44,19 +44,19 @@ export function ProjectCard({
                         link_url!==''?(
                             <Link target="_blank" href={link_url}>
 
-                                <Button className="md:h-8 group px-2.5 text-xs cursor-pointer shadow shadow-inherit  hover:bg-opacity-80 uppercase dark:hover:bg-opacity-70 font-medium group" variant={'default'} size={"sm"}>
+                                <Button className="md:h-8 group px-2.5 text-xs cursor-pointer shadow-md hover:shadow  hover:bg-opacity-80 uppercase dark:hover:bg-opacity-70 font-medium group" variant={'outline'} size={"sm"}>
 
                                     <span className="relative flex h-[1.2em] flex-col overflow-hidden">
                                         <span className="flex transition-transform duration-300 group-hover:-translate-y-full">
                                             {link}
 
-                                            <svg width="16" height="16" viewBox="0 0 22 24" xmlns="http://www.w3.org/2000/svg" className="group-hover:rotate-45 transition-transform fill-white dark:fill-black" fill="#000000"><g id="SVGRepo_bgCarrier" strokeWidth="0"></g><g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path fill="none" d="M0 0h24v24H0z"></path> <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z"></path> </g> </g></svg>
+                                            <svg width="16" height="16" viewBox="0 0 22 24" xmlns="http://www.w3.org/2000/svg" className="group-hover:rotate-45 transition-transform fill-foreground" fill="#000000"><g id="SVGRepo_bgCarrier" strokeWidth="0"></g><g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path fill="none" d="M0 0h24v24H0z"></path> <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z"></path> </g> </g></svg>
 
                                         </span>
                                         <span className="flex transition-transform duration-300 group-hover:-translate-y-full">
                                             {link}
 
-                                            <svg width="16" height="16" viewBox="0 0 22 24" xmlns="http://www.w3.org/2000/svg" className="group-hover:rotate-45 transition-transform fill-white dark:fill-black" fill="#000000"><g id="SVGRepo_bgCarrier" strokeWidth="0"></g><g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path fill="none" d="M0 0h24v24H0z"></path> <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z"></path> </g> </g></svg>
+                                            <svg width="16" height="16" viewBox="0 0 22 24" xmlns="http://www.w3.org/2000/svg" className="group-hover:rotate-45 transition-transform fill-foreground" fill="#000000"><g id="SVGRepo_bgCarrier" strokeWidth="0"></g><g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path fill="none" d="M0 0h24v24H0z"></path> <path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z"></path> </g> </g></svg>
 
 
                                         </span>
@@ -66,7 +66,7 @@ export function ProjectCard({
                             </Link>
 
                         ):
-                            <Button className="md:h-8 px-2.5 text-xs " disabled variant={'default'}>{link}</Button>
+                            <Button className="md:h-8 px-2.5 text-xs " disabled variant={'secondary'}>{link}</Button>
 
                     }
                 </div>
