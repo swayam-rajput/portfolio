@@ -34,7 +34,7 @@ export function ProjectCard({
 
                 <div className="gap-1.5 flex-wrap text-xs flex ">
                     {tech_stack.map((tag,index)=>(
-                        <div key={index} className="dark:bg-zinc-700 border duration-150 bg-zinc-300/70 px-2 py-1 shadow opacity-80 hover:opacity-100  text-xs scale-95 rounded-sm cursor-default">{tag}</div>
+                        <div key={index} className="dark:bg-zinc-700 border duration-150  px-2 py-1 shadow opacity-80 hover:opacity-100  text-xs scale-95 rounded-sm cursor-default">{tag}</div>
                     ))}
                 </div>
                 <div data-cuelume-press='release' className="link">
